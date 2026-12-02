@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-11-22T05:44:04Z",
+  "generatedAt": "2026-12-02T20:00:42Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.9.42-dogfood.1",
-      "versionCode": 373,
-      "title": "373 · OpenAI 实时听写与联合包精简",
-      "summary": "支持 OpenAI 实时听写和输入框预览，优化服务配置检查。精简联合包，保留本机识别、26 键和九宫格。已有 Debug 签名包可覆盖升级。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.42-dogfood.1",
-      "apkName": "V_IME-v1.9.42-dogfood.1-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.42-dogfood.1/V_IME-v1.9.42-dogfood.1-debug.apk",
-      "apkSha256": "405c30cd51715bbd1d4e3a11d999b3166a0186ceeb8d4ff5e58cf6373cf13241",
+      "versionName": "1.9.46-dogfood.1",
+      "versionCode": 387,
+      "title": "387 · 速记全屏页、密码框保护与剪贴板",
+      "summary": "速记录音改为三键并可展开全屏，收起后下次弹出键盘会回到对应状态。密码框不能语音输入，也不再被预览读取。键盘快捷设置可开剪贴板历史（默认关），候选栏粘贴提示默认开。已有 Debug 签名包可覆盖升级，不能降级。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.1",
+      "apkName": "V_IME-v1.9.46-dogfood.1-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.1/V_IME-v1.9.46-dogfood.1-debug.apk",
+      "apkSha256": "dd712870a93016ed93a47b3be9b7ebff30252d326fb48eaae8ebaa5cdc8dfb87",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.42-dogfood.1/373/V_IME-v1.9.42-dogfood.1-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.1/387/V_IME-v1.9.46-dogfood.1-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
