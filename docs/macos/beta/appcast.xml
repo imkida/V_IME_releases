@@ -4,55 +4,45 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VIME</title>
         <item>
-            <title>1.10.0</title>
-            <pubDate>Fri, 20 Nov 2026 10:50:48 +0800</pubDate>
+            <title>1.11.0</title>
+            <pubDate>Thu, 03 Dec 2026 18:56:10 +0800</pubDate>
             <link>https://imkida.github.io/V_IME_releases/macos/</link>
-            <sparkle:version>2026112002</sparkle:version>
-            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:version>2026120302</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Vime 1.10.0 公测更新
+            <description sparkle:format="markdown"><![CDATA[# Vime 1.11.0 公测更新
 
-构建号：2026112002 · macOS 14+
-
-**我的词库**
-- 手动添加的词条和原来的「常用词」合并成「我的词库」。每条词条可以选用途（帮助识别写对、统一写法，或两者都要），也可以只在指定的 App 里生效。原来的常用词会移到「待整理」，原文保留。
-- 识别和整理时，词库里的词条会随请求一起发给你正在使用的识别和整理服务，帮助写对人名、术语等专有名词。新装默认开启；升级后沿用你原来的设置。随时可以在设置里关闭，关闭后立即停止附带。
-- 词库暂时保存不了时会明确提示，不会默默丢失。
-
-**整理更稳**
-- 整理后更好地保留你原有的分段、换行和列表层级。
-- 整理结果把一整段换成了无关内容，或者把「不要」「不宜」这类否定说反了，会自动退回你的原话，不会把意思改错。
-- 「一块」「切成三块」这类量词不再被当成金额改写；「两万块」这类金额的写法更准。口述时重复说同一个数，不会再因此退回原话。
-
-**设置与备份**
-- 设置没有保存成功时，会恢复成已保存的值，并就地提示「没有保存」和「重试」。
-- 导入备份时，会先预览本地历史记录的变化，默认不勾选，不会未经确认就打开历史保存；覆盖导入不会丢失已保存的 API Key；部分项目导入失败时如实说明哪些没有完成。
-- 设置页的说法和分组做了整理，例如「听写状态条」「权限帮助」「默认快捷键」，服务检查可以取消。
-- 设置里新增「匿名使用统计」说明。目前不上传任何数据。
+构建号：2026120302 · macOS 14+
 
 **听写**
-- 听写时打开菜单栏菜单，实时文字照常出现，不再等菜单关闭才一下子补出来。
-- 没开速记时，打开「历史」直接看到输入历史；以前用过速记的，仍可切到「速记记录」查看。
-- 修复：说完一段停下来想一会儿再接着说，偶尔会提示「语音转文字失败」（E901），已经识别出的内容也一起丢失。现在停顿留下的空白不会再让整段听写失败。
+- 说完后立刻按 Esc，仍能取消这次听写。修复了听写偶尔覆盖刚选中的另一段文字，以及右 ⌘ 组合键偶尔误触发的问题。
+- 使用默认云识别时，很短的话不再容易被误判成没说话而丢掉。只有音量和本机检测都判定没有说话，才会跳过上传。
+- 听写结果可能已经送到输入框时，提示会显示「已发送」，复制后会提醒先核对输入框，避免重复粘贴。
+- 在「关于」里可以直接打开 Vime 主页。
+
+**本机离线听写（默认关闭）**
+- 这个版本随包提供本机离线听写。你可以在设置里开启，让 Vime 在本机识别语音，也可以用保留下来的录音重新识别。
+
+**听写实时预览（默认关闭）**
+- 可在设置里选择浮窗或输入框内预览。网页和部分桌面应用会用浮窗。密码和敏感输入框会受到保护。如果预览没能显示，听写完成后仍会按平时的方式送出文字。
+- 新增更多敏感输入提示。新增的判断只看当前输入框，页面其他位置的敏感字样不会影响你正在使用的普通输入框。
 
 **实验室：速记（默认关闭）**
-- 新增「速记」：在设置 › 系统与权限 › 实验室 里打开「Vime AI 速记」后，按右⌘＋;（按住右⌘ 再按分号）唤起速记纸面，边说边出字，说完自动整理成稿，可以保存为 Markdown。
-- 录音分段保存，退出或意外关闭后可以恢复。录音设备断开时会自动暂停，并保留已经录下的内容。
-- 暂停后再按一次快捷键，会结束上一篇（照常整理），并立刻开始新的一篇。想接着写上一篇，就点「继续」。
-- 整理时如果漏掉了原有内容，会保留原稿；保存时不会覆盖已有文件：「更新文件」遇到内容明显变少会另存一份新文件；另存为选中了已有的文件时不会写入，请换一个文件名。
-- 保存文件夹被移走、改名或换掉后，速记不会再把文件写到别处，会提示你重新选择保存位置或另存为。
-- 文件名太长时会自动缩短；实在放不下会提示你另存为。保存中途出错时，会告诉你哪个文件可能不完整、放在哪里。
+- 菜单里可以直接点「新速记」，也可以用「速记记录…」找回以前的稿子。关闭速记窗口会结束当前会话。速记功能关闭时，从历史打开速记会看到如何重新开启。
+- 整理完成会显示稿名，可以直接打开或复制。识别或整理失败时，会告诉你卡在哪一步，并提供「重试」。识别没有出字但录音还在时，可以找回录音再试。
+- 听写未能识别的录音可以暂存到速写本再试。把本机录音交给云端识别前，会先请你确认。
+- 保存位置不可写，或找不到可用的自动文件名时，会提示你重新选择保存位置或另存。
 
-保留现有输入能力、个人设置和历史记录。实验室功能（包括速记）继续默认关闭，不改变服务地址或识别模型。
-
-本次只更新 Vime 主应用，不包含 Vime Note，也不包含本机离线听写。
-
-建议更新，不新增强制升级；旧版安装包保留。
+**Vime Note（初版）**
+- 只在 Vime 的设置 › 系统与权限 › 实验室提供下载。下载后请自己把 Vime Note 拖入「应用程序」。初版没有自动更新。
+- 整理会把标题和正文发给你所选的服务，开启云端词条提示时会附带你的词条。服务方保留多久由其自身规则决定。启动时会补发上次已准备好但还没发出的整理或排版任务。
+- 新安装时，自动排版默认关闭。
+- 卸载 Vime Note 后，文稿、录音、草稿、模型、偏好设置和钥匙串里保存的服务密钥会保留。
 ]]></description>
-            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.10.0/2026112002/V_IME-1.10.0-2026112002-macos.zip" length="19483460" type="application/octet-stream" sparkle:edSignature="Fc3djkQMXpOfE0L0zndgvmjfLj1QnrJkY4CpsLONJZ947pHTVH+2qoiSRsdi7FB7/0iS+1hktHJwkZBCSndDAg=="></enclosure>
+            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.11.0/2026120302/V_IME-1.11.0-2026120302-macos.zip" length="38516990" type="application/octet-stream" sparkle:edSignature="i2h3BcOgwzWoquOHGajRdiy9Af18e82x1zGATWlJZactxfbfc7Vsv6F2bdZYc96qHoBw5VR6O9pF6In3ONzODQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bwZ0oFwId8IsenUI8H+DufmQ3NmGLwtMfi32qfKBZtzhpPr9dfsQtPM24WL537/Ff/DeQjZnfOzTTj2EDplTDw==
-length: 4841
+edSignature: C4tmAXY7vGlerxLJ+eCb5GsciciA5Vcj+t41qlAFzrdu7/OGRg49zEoFbjYOJpF3xwwXKDEDylfR/7ZkLpVQAA==
+length: 3754
 -->
