@@ -1,41 +1,41 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-03T11:10:00Z",
+  "generatedAt": "2026-12-09T11:31:35Z",
   "platform": "macos",
   "channels": {
     "beta": {
-      "versionName": "1.11.0",
-      "title": "VIME macOS v1.11.0 beta · build 2026120302 · macOS 14+ · 已通过 macOS 安全检查",
-      "summary": "# Vime 1.11.0 公测更新\n\n构建号：2026120302 · macOS 14+\n\n**听写**\n- 说完后立刻按 Esc，仍能取消这次听写。修复了听写偶尔覆盖刚选中的另一段文字，以及右 ⌘ 组合键偶尔误触发的问题。\n- 使用默认云识别时，很短的话不再容易被误判成没说话而丢掉。只有音量和本机检测都判定没有说话，才会跳过上传。\n- 听写结果可能已经送到输入框时，提示会显示「已发送」，复制后会提醒先核对输入框，避免重复粘贴。\n- 在「关于」里可以直接打开 Vime 主页。\n\n**本机离线听写（默认关闭）**\n- 这个版本随包提供本机离线听写。你可以在设置里开启，让 Vime 在本机识别语音，也可以用保留下来的录音重新识别。\n\n**听写实时预览（默认关闭）**\n- 可在设置里选择浮窗或输入框内预览。网页和部分桌面应用会用浮窗。密码和敏感输入框会受到保护。如果预览没能显示，听写完成后仍会按平时的方式送出文字。\n- 新增更多敏感输入提示。新增的判断只看当前输入框，页面其他位置的敏感字样不会影响你正在使用的普通输入框。\n\n**实验室：速记（默认关闭）**\n- 菜单里可以直接点「新速记」，也可以用「速记记录…」找回以前的稿子。关闭速记窗口会结束当前会话。速记功能关闭时，从历史打开速记会看到如何重新开启。\n- 整理完成会显示稿名，可以直接打开或复制。识别或整理失败时，会告诉你卡在哪一步，并提供「重试」。识别没有出字但录音还在时，可以找回录音再试。\n- 听写未能识别的录音可以暂存到速写本再试。把本机录音交给云端识别前，会先请你确认。\n- 保存位置不可写，或找不到可用的自动文件名时，会提示你重新选择保存位置或另存。\n\n**Vime Note（初版）**\n- 只在 Vime 的设置 › 系统与权限 › 实验室提供下载。下载后请自己把 Vime Note 拖入「应用程序」。初版没有自动更新。\n- 整理会把标题和正文发给你所选的服务，开启云端词条提示时会附带你的词条。服务方保留多久由其自身规则决定。启动时会补发上次已准备好但还没发出的整理或排版任务。\n- 新安装时，自动排版默认关闭。\n- 卸载 Vime Note 后，文稿、录音、草稿、模型、偏好设置和钥匙串里保存的服务密钥会保留。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/macos-v1.11.0",
+      "versionName": "1.12.0",
+      "title": "VIME macOS v1.12.0 beta · build 2026120901 · macOS 14+ · 已通过 macOS 安全检查",
+      "summary": "# Vime 1.12.0 公测更新\n\n构建号：2026120901 · macOS 14+\n\n**匿名统计**\n- 你使用 Vime 的日子，Vime 会发送一条匿名基础记录，只含日期、平台、版本、发行渠道和一个只在当天有效的随机编号，用来了解每天有多少人在使用、各版本是否稳定。不含录音、你说的或写的内容，也不含任何能识别你身份的信息。以前选择过不发送统计的，保持不发送。\n- 新增「体验改善计划」，默认不加入。加入后只按天发送「开始听写」「已确认写入输入框」两项次数所在的档位（如「2–5 次」），不发确切次数和任何内容。可随时在设置 › 隐私里退出，退出后会清除本机还没发送的记录。\n\n**听写**\n- 听写结果可能已经送到输入框、但还没确认时，会请你先核对输入框，不会把上一次的结果混进新的错误提示。\n- 有录音在等待重试时，如果暂时不能开始新的录音，等待重试的那段录音会保留下来，不会丢。\n\n**实验室：速记（默认关闭）**\n- 识别没有出字、但录音里可能有声音时，录音会保留在速记记录里，可以再试一次或删除。\n- 速记成稿默认改用 qwen3.7-flash，成稿更快。\n\n**Vime Note**\n- 新的整理提示词：整理后的文稿更贴近你说的原意和结构。已知问题：整理时可能把叙述者写成「说话人」，而不是保留「我」，后续版本改进。\n- 一篇文稿从开始整理到出草稿，通常约 15 秒，较长的约 20 秒。\n- 用 Vime 云识别失败时，提示会说明：重新转写会重新识别整段录音，可能再次计入用量；已经完成的部分已计入用量。\n- 带标签的速记在侧栏显示正确的标题。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/macos-v1.12.0",
       "mandatory": false,
-      "buildNumber": 2026120302,
+      "buildNumber": 2026120901,
       "minSystemVersion": "14.0",
       "assets": [
         {
-          "name": "V_IME-1.11.0-2026120302-macos.dmg",
-          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.11.0/2026120302/V_IME-1.11.0-2026120302-macos.dmg",
-          "sha256": "726bd2d03832d7b2ff14fad314e56def63eaa2dfd9c6045d67e397347a143c9f",
-          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.11.0/V_IME-1.11.0-2026120302-macos.dmg",
-          "sizeBytes": 42863808,
+          "name": "V_IME-1.12.0-2026120901-macos.dmg",
+          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.12.0/2026120901/V_IME-1.12.0-2026120901-macos.dmg",
+          "sha256": "03ba6aa0e326b6d3a3ffab57295313fc4c981c0ebfa65eddac4ec9db9e0824c2",
+          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.12.0/V_IME-1.12.0-2026120901-macos.dmg",
+          "sizeBytes": 43088636,
           "installerType": "dmg",
           "arch": "universal",
           "minSystemVersion": "14.0"
         },
         {
-          "name": "V_IME-1.11.0-2026120302-macos.zip",
-          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.11.0/2026120302/V_IME-1.11.0-2026120302-macos.zip",
-          "sha256": "c31cce548c624a6fd33d6a511dab827fc9c4f21d43d54668a0258fa67f46d0bd",
-          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.11.0/V_IME-1.11.0-2026120302-macos.zip",
-          "sizeBytes": 38516990,
+          "name": "V_IME-1.12.0-2026120901-macos.zip",
+          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.12.0/2026120901/V_IME-1.12.0-2026120901-macos.zip",
+          "sha256": "66b2f6989cebd03bbd07530af382b1685ff5429741023c3389ab131bef9d76ba",
+          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.12.0/V_IME-1.12.0-2026120901-macos.zip",
+          "sizeBytes": 38731006,
           "installerType": "zip",
           "arch": "universal",
           "minSystemVersion": "14.0",
-          "sparkleEdDsaSignature": "i2h3BcOgwzWoquOHGajRdiy9Af18e82x1zGATWlJZactxfbfc7Vsv6F2bdZYc96qHoBw5VR6O9pF6In3ONzODQ=="
+          "sparkleEdDsaSignature": "+HhJYw+Eejig9q/vaKh7TmArNMl3rd/QQXuaY0SB3a8I1HruCy9fm1olcXnGGY25EyDFeO955FF4RIFBT7KVDA=="
         }
       ],
       "appcastUrl": "https://imkida.github.io/V_IME_releases/macos/beta/appcast.xml",
-      "sparkleEdDsaSignature": "i2h3BcOgwzWoquOHGajRdiy9Af18e82x1zGATWlJZactxfbfc7Vsv6F2bdZYc96qHoBw5VR6O9pF6In3ONzODQ=="
+      "sparkleEdDsaSignature": "+HhJYw+Eejig9q/vaKh7TmArNMl3rd/QQXuaY0SB3a8I1HruCy9fm1olcXnGGY25EyDFeO955FF4RIFBT7KVDA=="
     }
   },
   "productName": "VIME",
