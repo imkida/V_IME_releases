@@ -4,38 +4,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VIME</title>
         <item>
-            <title>1.12.0</title>
-            <pubDate>Wed, 09 Dec 2026 18:58:49 +0800</pubDate>
+            <title>1.12.1</title>
+            <pubDate>Thu, 10 Dec 2026 10:08:28 +0800</pubDate>
             <link>https://imkida.github.io/V_IME_releases/macos/</link>
-            <sparkle:version>2026120901</sparkle:version>
-            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <sparkle:version>2026121001</sparkle:version>
+            <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Vime 1.12.0 公测更新
+            <description sparkle:format="markdown"><![CDATA[# Vime 1.12.1 公测更新
 
-构建号：2026120901 · macOS 14+
-
-**匿名统计**
-- 你使用 Vime 的日子，Vime 会发送一条匿名基础记录，只含日期、平台、版本、发行渠道和一个只在当天有效的随机编号，用来了解每天有多少人在使用、各版本是否稳定。不含录音、你说的或写的内容，也不含任何能识别你身份的信息。以前选择过不发送统计的，保持不发送。
-- 新增「体验改善计划」，默认不加入。加入后只按天发送「开始听写」「已确认写入输入框」两项次数所在的档位（如「2–5 次」），不发确切次数和任何内容。可随时在设置 › 隐私里退出，退出后会清除本机还没发送的记录。
+构建号：2026121001 · macOS 14+
 
 **听写**
-- 听写结果可能已经送到输入框、但还没确认时，会请你先核对输入框，不会把上一次的结果混进新的错误提示。
-- 有录音在等待重试时，如果暂时不能开始新的录音，等待重试的那段录音会保留下来，不会丢。
+- 用 Vime 云服务识别整段录音时，如果网络中断或服务正忙，Vime 不再自动重复提交同一段录音，避免重复计入用量；提示会说明录音是否还在处理、是否需要重试。
 
 **实验室：速记（默认关闭）**
-- 识别没有出字、但录音里可能有声音时，录音会保留在速记记录里，可以再试一次或删除。
-- 速记成稿默认改用 qwen3.7-flash，成稿更快。
+- 收起后的小胶囊改成和听写浮窗一样的三格样式：录音时左边是「结束」，中间是声波和计时，右边是「暂停」；暂停后右边变成「继续」。
+- 结束后不再直接消失：同一个胶囊里先显示「整理中」，整理好后显示「已整理」并可以直接打开；整理没完成时会提示，并可以在速记记录里找到这一篇。
+- 录音设备断开、需要重试等情况，胶囊会显示原因和下一步可以点的按钮。
+- 实时识别没有完成时，提示改为「转写未完成。」，录音仍保留在速记记录里。
 
 **Vime Note**
-- 新的整理提示词：整理后的文稿更贴近你说的原意和结构。已知问题：整理时可能把叙述者写成「说话人」，而不是保留「我」，后续版本改进。
-- 一篇文稿从开始整理到出草稿，通常约 15 秒，较长的约 20 秒。
-- 用 Vime 云识别失败时，提示会说明：重新转写会重新识别整段录音，可能再次计入用量；已经完成的部分已计入用量。
-- 带标签的速记在侧栏显示正确的标题。
+- 侧栏可以收起和展开；标签筛选改成带文字的「标签」按钮。
+- 文稿列表第二行显示时间、状态和正文开头几句，来源和标签放进悬停提示。
+- 速记文稿的标签页和窗口标题显示文稿标题，不再显示「working」。
+- 删除确认、设置页等处的提示文字更简洁；界面圆角统一。
 ]]></description>
-            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.12.0/2026120901/V_IME-1.12.0-2026120901-macos.zip" length="38731006" type="application/octet-stream" sparkle:edSignature="+HhJYw+Eejig9q/vaKh7TmArNMl3rd/QQXuaY0SB3a8I1HruCy9fm1olcXnGGY25EyDFeO955FF4RIFBT7KVDA=="></enclosure>
+            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.12.1/2026121001/V_IME-1.12.1-2026121001-macos.zip" length="38886375" type="application/octet-stream" sparkle:edSignature="0/J9yPHg1Jl3eTiRz+LfxfNvsCDLpCfqUG2OK7aISRPtVtV9MnS/nu9C+lUIwIP3gyrz3dXv92A/7wZ8NdKICA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pa0gNkfq/10SreMHbp/X9ERv7rcZG4CmayiIgPpQ5hMDzi7DaDksGUWb9cyvm8XH1ihlo1NEk4B9OrriFoQVDQ==
-length: 3025
+edSignature: SMDuy8uf7xaxKsng+AfsqugkpYVSzBl0F72hwKBjIpww7CXbSFvmnYW5Gk0Khn/jeM2XxFUb9ugv8PSxqUaOAw==
+length: 2567
 -->
