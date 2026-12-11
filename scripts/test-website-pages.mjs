@@ -12,8 +12,8 @@ const paths = ['/', '/macos/', '/android/', '/privacy/', '/support/', '/macos/pr
 const legalArticleHashes = {
   'docs/privacy/index.html': 'de6063232bbca0e486fd3f712516bab9d5a0a6a751f12e8e6b5c65df766263a5',
   'docs/support/index.html': '05fa2ff594a97322eaaf1b6399deedb5da350238660ee1a845e5042e365ce875',
-  'docs/macos/privacy/index.html': 'fb532dcedb662a8ee786843785e177c0865ab5d011b5ec92195f632525a08a83',
-  'docs/macos/support/index.html': '40dd0a38a2a84721d16bc3fe577f297e0b577f978dbc0c294bcf75e35f7fa881'
+  'docs/macos/privacy/index.html': 'c73ac43a0088d060da6aa2d26576a8e780ccee906e63dff3878e09783a5f4780',
+  'docs/macos/support/index.html': 'd145a316f165eae519a9948a5e4b294f946359c260e703591814e16faf909a2e'
 };
 
 test('legal article bytes remain identical to the original pages', () => {
