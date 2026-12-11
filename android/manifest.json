@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-02T20:00:42Z",
+  "generatedAt": "2026-12-11T06:58:07Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.9.46-dogfood.1",
-      "versionCode": 387,
-      "title": "387 · 速记全屏页、密码框保护与剪贴板",
-      "summary": "速记录音改为三键并可展开全屏，收起后下次弹出键盘会回到对应状态。密码框不能语音输入，也不再被预览读取。键盘快捷设置可开剪贴板历史（默认关），候选栏粘贴提示默认开。已有 Debug 签名包可覆盖升级，不能降级。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.1",
-      "apkName": "V_IME-v1.9.46-dogfood.1-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.1/V_IME-v1.9.46-dogfood.1-debug.apk",
-      "apkSha256": "dd712870a93016ed93a47b3be9b7ebff30252d326fb48eaae8ebaa5cdc8dfb87",
+      "versionName": "1.9.46-dogfood.16",
+      "versionCode": 402,
+      "title": "402 · 匿名统计公测",
+      "summary": "本次公测补齐 Android 匿名统计、首次告知和退出入口。体验改善计划默认关闭，可在设置中自主选择。可选更新，支持同公测 Debug 签名覆盖。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.16",
+      "apkName": "V_IME-v1.9.46-dogfood.16-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.16/V_IME-v1.9.46-dogfood.16-debug.apk",
+      "apkSha256": "2bcb8897a0996fb7c0f3d28ddbcd1b87369fcd5d5d87cf91640ffc026146ad81",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.1/387/V_IME-v1.9.46-dogfood.1-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.16/402/V_IME-v1.9.46-dogfood.16-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
