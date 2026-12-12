@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-11T06:58:07Z",
+  "generatedAt": "2026-12-12T17:44:17Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.9.46-dogfood.16",
-      "versionCode": 402,
-      "title": "402 · 匿名统计公测",
-      "summary": "本次公测补齐 Android 匿名统计、首次告知和退出入口。体验改善计划默认关闭，可在设置中自主选择。可选更新，支持同公测 Debug 签名覆盖。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.16",
-      "apkName": "V_IME-v1.9.46-dogfood.16-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.16/V_IME-v1.9.46-dogfood.16-debug.apk",
-      "apkSha256": "2bcb8897a0996fb7c0f3d28ddbcd1b87369fcd5d5d87cf91640ffc026146ad81",
+      "versionName": "1.9.46-dogfood.20",
+      "versionCode": 406,
+      "title": "406 · 键盘修复与本机输入统计",
+      "summary": "修复键盘重显时高亮错位和学习记录写回截短，改进退格与成对符号。设置首页可查看本机输入统计，支持图片分享和加密备份。体验改善计划需单独确认。可选更新，请用同签名公测版覆盖安装。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.20",
+      "apkName": "V_IME-v1.9.46-dogfood.20-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.20/V_IME-v1.9.46-dogfood.20-debug.apk",
+      "apkSha256": "cc293ec2034c7ec0248b92cc79c2b6bdede92d2408d5a599d14081d0c67b14ad",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.16/402/V_IME-v1.9.46-dogfood.16-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.20/406/V_IME-v1.9.46-dogfood.20-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
