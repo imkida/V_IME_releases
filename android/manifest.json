@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-12T17:44:17Z",
+  "generatedAt": "2026-12-13T18:30:03Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.9.46-dogfood.20",
-      "versionCode": 406,
-      "title": "406 · 键盘修复与本机输入统计",
-      "summary": "修复键盘重显时高亮错位和学习记录写回截短，改进退格与成对符号。设置首页可查看本机输入统计，支持图片分享和加密备份。体验改善计划需单独确认。可选更新，请用同签名公测版覆盖安装。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.46-dogfood.20",
-      "apkName": "V_IME-v1.9.46-dogfood.20-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.46-dogfood.20/V_IME-v1.9.46-dogfood.20-debug.apk",
-      "apkSha256": "cc293ec2034c7ec0248b92cc79c2b6bdede92d2408d5a599d14081d0c67b14ad",
+      "versionName": "1.10.0-dogfood.2",
+      "versionCode": 408,
+      "title": "408 · 设置改版与输入统计优化",
+      "summary": "速记选项集中在「数据与隐私」下的「速记设置」。开启本机输入统计后即可查看看板，在底部暂停或恢复统计，备份配置时可选入统计汇总。本机统计与体验改善计划分别选择。可选更新，请用同签名版本覆盖安装。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.2",
+      "apkName": "V_IME-v1.10.0-dogfood.2-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.2/V_IME-v1.10.0-dogfood.2-debug.apk",
+      "apkSha256": "7c4c7798ece76d6d97f6e06563b459f8a946a91cbfe3c3530c96390e774d82c0",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.46-dogfood.20/406/V_IME-v1.9.46-dogfood.20-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.2/408/V_IME-v1.10.0-dogfood.2-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
