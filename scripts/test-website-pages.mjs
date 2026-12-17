@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
-const paths = ['/', '/macos/', '/android/', '/privacy/', '/support/', '/macos/privacy/', '/macos/support/', '/android/privacy/', '/android/support/'];
+const paths = ['/', '/macos/', '/android/', '/note/', '/privacy/', '/support/', '/macos/privacy/', '/macos/support/', '/android/privacy/', '/android/support/'];
 
 // SHA-256 of each complete <article>…</article> block, including whitespace. iOS pages are the
 // origin/main 80a0166a originals; the Mac pages were updated on 2026-11-11 for anonymous usage statistics.
@@ -26,6 +26,7 @@ test('legal article bytes remain identical to the original pages', () => {
 
 // Each page's share card; the files ship from docs/macos/assets and are 1200×630 PNGs.
 const shareImages = {
+  '/note/': 'og-note.png',
   '/': 'og-mac.png', '/macos/': 'og-mac.png', '/macos/privacy/': 'og-mac.png', '/macos/support/': 'og-mac.png',
   '/android/': 'og-android.png', '/android/privacy/': 'og-android.png', '/android/support/': 'og-android.png', '/privacy/': 'og-vime.png', '/support/': 'og-vime.png'
 };
@@ -65,7 +66,7 @@ test('all public pages have canonical and sharing metadata and are listed for cr
 });
 
 test('legal pages share a static shell and link their Mac, Android and iOS counterparts', () => {
-  for (const path of paths.slice(3)) {
+  for (const path of paths.slice(4)) {
     const html = read('docs' + path + 'index.html');
     const kind = path.includes('privacy') ? 'privacy' : 'support';
     const platform = path.startsWith('/macos/') ? 'mac' : path.startsWith('/android/') ? 'android' : 'ios';
@@ -93,7 +94,7 @@ test('legal pages share a static shell and link their Mac, Android and iOS count
 // and support documents).
 const legalPages = ['docs/privacy/index.html', 'docs/support/index.html', 'docs/macos/privacy/index.html', 'docs/macos/support/index.html',
   'docs/android/privacy/index.html', 'docs/android/support/index.html'];
-const staticPages = ['docs/android/index.html', ...legalPages];
+const staticPages = ['docs/note/index.html', 'docs/android/index.html', ...legalPages];
 const fullFooter = ['/', '/android/', '/macos/privacy/', '/macos/support/', 'mailto:kida.wong@gmail.com', 'https://beian.miit.gov.cn/'];
 const androidFooter = ['/', '/android/', '/android/privacy/', '/android/support/', 'mailto:kida.wong@gmail.com', 'https://beian.miit.gov.cn/'];
 const hrefs = block => [...block.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
