@@ -382,6 +382,8 @@ npm test
 
 正式发布清单与页面进入 `main` 后，GitHub Pages 沿现有 `main:/docs` 自动发布 vimebot.ai / www.vimebot.ai；`Website sync` 工作流等待海外实际页面与该提交相同，再同步国内 vimebot.com / www.vimebot.com。执行前确认 source 仍是当前 main，串行完成一次发布；之后核对四域名 HTTPS、首页、清单与实际资源字节。下载地址、文件大小、SHA-256、版本与构建来自同一份正式 manifest，不独立维护国内数据。
 
+Vime 速记本独立下载页统一使用 [vimebot.ai/note/](https://vimebot.ai/note/)。四个域名的主站均指向这个地址。独立页与站点地图由 GitHub Pages 发布并核对，未新增国内桶的写入路径。
+
 国内只写官网的首页、隐私/支持页、两份 release.json 和当前引用的公开资源，先资源后清单再首页，旧资源保留。不会写 appcast、安装包、管理后台、DNS、OSS 桶策略、证书、RAM 或 FC。备案页脚由现有按域名逻辑保留，HTTPS 自动续期继续由现有阿里云函数负责。官网同步运行在 GitHub 托管执行器，不需要 Mac 开机。
 
 运行摘要记录 source commit、版本、构建、实际上传文件及四域名核对结果。漂移、上传失败或核对失败时工作流失败，不记已同步；先定位对应运行，再从 Actions 的 `Website sync` 对当前 main 手动恢复，禁止为了刷绿重复启动。发布角色仅信任本仓 main 的 OIDC token，不授予 PR/其他仓库权限；`VIME_WEBSITE_ROLE_ARN`、`VIME_WEBSITE_OIDC_PROVIDER_ARN` 为部署所需仓库变量。

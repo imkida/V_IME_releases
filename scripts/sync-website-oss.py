@@ -18,6 +18,9 @@ ROOT = Path(__file__).resolve().parent.parent
 BUCKET = "vime-official-site-cn-hangzhou"
 REGION = "cn-hangzhou"
 HOSTS = ("vimebot.ai", "www.vimebot.ai", "vimebot.com", "www.vimebot.com")
+# These URLs are served by GitHub Pages. The OSS role covers the existing
+# mirrored routes and macos/assets/ only. All homepages link to the canonical Note page.
+PAGES_ONLY = ("sitemap.xml", "note/index.html")
 PAGES = ("index.html", "macos/index.html", "android/index.html", "note/index.html", "privacy/index.html",
          "support/index.html", "macos/privacy/index.html", "macos/support/index.html",
          "android/privacy/index.html", "android/support/index.html")
@@ -158,6 +161,7 @@ def main():
     args = parser.parse_args()
     subprocess.run(["node", str(ROOT / "scripts/sync-download-page.mjs"), "--check"], check=True)
     files = website_files()
+    mirrored = {key: data for key, data in files.items() if key not in PAGES_ONLY}
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     uploaded = []
     if args.deploy:
@@ -167,14 +171,14 @@ def main():
             raise RuntimeError("Deployment is restricted to this repository's current main workflow")
         wait_for_pages(files, sha)
         require_current_main(sha)
-        uploaded = deploy(files, sha)
+        uploaded = deploy(mirrored, sha)
     for host in HOSTS:
-        verify_site(host, files)
+        verify_site(host, files if host.endswith(".ai") else mirrored)
     manifest = json.loads(files["release.json"])
     release = manifest["channels"]["beta"]
     receipt = {"sourceCommit": sha, "version": release["versionName"],
                "build": release["buildNumber"], "hosts": HOSTS, "uploaded": uploaded,
-               "verifiedFiles": list(files), "allBytesEqual": True}
+               "pagesOnly": list(PAGES_ONLY), "verifiedFiles": list(mirrored), "allBytesEqual": True}
     args.receipt.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(receipt, ensure_ascii=False))
 
