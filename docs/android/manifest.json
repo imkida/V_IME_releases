@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-13T18:30:03Z",
+  "generatedAt": "2026-12-17T03:58:50Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.10.0-dogfood.2",
-      "versionCode": 408,
-      "title": "408 · 设置改版与输入统计优化",
-      "summary": "速记选项集中在「数据与隐私」下的「速记设置」。开启本机输入统计后即可查看看板，在底部暂停或恢复统计，备份配置时可选入统计汇总。本机统计与体验改善计划分别选择。可选更新，请用同签名版本覆盖安装。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.2",
-      "apkName": "V_IME-v1.10.0-dogfood.2-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.2/V_IME-v1.10.0-dogfood.2-debug.apk",
-      "apkSha256": "7c4c7798ece76d6d97f6e06563b459f8a946a91cbfe3c3530c96390e774d82c0",
+      "versionName": "1.10.0-dogfood.8",
+      "versionCode": 415,
+      "title": "415 · 默认面板、横滑切换与听写写入保护",
+      "summary": "可设置默认面板，横滑切换语音、键盘和速记。修复听写停录后切换输入框可能写错位置的问题，改进剪贴板预览与速记中断提示。沿用原统计选择。可选更新，仅同签名且版本号低于 415 的用户可覆盖升级。已装 416 请保留当前版本。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.8",
+      "apkName": "V_IME-v1.10.0-dogfood.8-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.8/V_IME-v1.10.0-dogfood.8-debug.apk",
+      "apkSha256": "a1258fb442c127e4d7cce61573a8be2180ba4f98f73b93db807e1c3761acb6a8",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.2/408/V_IME-v1.10.0-dogfood.2-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.8/415/V_IME-v1.10.0-dogfood.8-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
