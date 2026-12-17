@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Vime Note · Vime 速记本 — Mac 版官方下载</title>
+<meta name="description" content="下载 Mac 版 Vime 速记本。录下想法，回听原声，把选中的几句整理成文。可独立使用，也能与 Vime 配合。">
+<link rel="canonical" href="https://vimebot.ai/note/">
+<link rel="icon" href="/macos/assets/vime-note.png">
+<meta property="og:title" content="Vime Note · Vime 速记本">
+<meta property="og:description" content="先说下来，再慢慢写。下载 Mac 版 Vime 速记本。">
+<meta property="og:url" content="https://vimebot.ai/note/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vime">
+<meta property="og:image" content="https://vimebot.ai/macos/assets/og-note.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vime Note · Vime 速记本，先说下来，再慢慢写。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/macos/assets/site-tokens.css">
+<script>try{const t=localStorage.getItem('vime-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+<style>
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+body{font:16px/1.7 var(--sans);background:var(--canvas);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--blue-ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.wrap{width:min(1140px,90%);margin:auto}
+header,.brand,.plat,.links,.fb,.actions,.download,.switcher,footer .wrap,.byline{display:flex;align-items:center}
+header{justify-content:space-between;padding-block:22px}
+.brand{font-size:21px;letter-spacing:-.04em;font-weight:680;gap:9px}
+.brand img{width:37px;height:37px}
+.plat,.links,.fb{font-size:14px;color:var(--muted);gap:22px}
+.soon{color:var(--subtle)}em{font:inherit;font-size:10px;vertical-align:top;margin-left:4px}
+.hero{display:grid;grid-template-columns:42% 58%;align-items:center;padding:clamp(42px,5.4vw,80px) 0 clamp(60px,7vw,110px)}
+.byline{gap:10px;font-weight:600;color:var(--blue-ink);font-size:18px}
+.byline span{font:500 12px var(--sans);border-left:1px solid var(--line);padding-left:11px;color:var(--muted)}
+h1{font-size:clamp(48px,5.3vw,76px);line-height:1.21;letter-spacing:-.055em;margin:18px 0 22px}
+h1 span{color:var(--blue-ink)}
+.lead{color:var(--muted);font-size:clamp(16px,1.35vw,19px);max-width:min(20em,92%);line-height:1.85}
+.actions{gap:20px;margin:32px 0 12px}
+.download{border-radius:15px;background:var(--button);justify-content:center;gap:10px;color:white;font-weight:600;padding:14px 23px;box-shadow:0 7px 20px var(--glow);transition:background var(--t-fast),transform var(--t-fast)}
+.download:hover{color:white;background:var(--button-hover);transform:translateY(-1px)}
+.actions a+a{font-size:15px;color:var(--blue-ink)}
+.meta{font-size:13px;color:var(--subtle)}
+.stage{position:relative;isolation:isolate;min-width:0;padding:21px 20px 14px}
+.stage:before{content:"";inset:-10% -3%;position:absolute;background:radial-gradient(ellipse at 55% 47%,var(--glow2),transparent 70%);z-index:-1}
+.shot{position:relative;aspect-ratio:1.34;display:grid;align-items:center}
+.shot:before,.shot:after{content:"";position:absolute;inset:4% 1% 1%;border-radius:16px;transform:rotate(-4deg);background:linear-gradient(105deg,var(--button),var(--wave));box-shadow:var(--shadow);z-index:-1}
+.shot:after{background:var(--surface);inset:3% 1% 0;transform:rotate(-2deg);border:1px solid var(--line)}
+.shot a{display:block;cursor:zoom-in}.shot img{width:100%;border-radius:2%;box-shadow:var(--shadow);display:block}
+.switcher[hidden],.shot a[hidden]{display:none}
+.shot .dark{width:92%;justify-self:center}
+.switcher{justify-content:center;gap:6px;margin:32px auto 0;position:relative}
+.switcher button{font:500 14px var(--sans);color:var(--muted);border:1px solid transparent;border-radius:25px;padding:9px 17px;cursor:pointer;background:none}
+.switcher button[aria-pressed=true]{color:var(--blue-ink);background:var(--surface);border-color:var(--line);box-shadow:0 3px 8px var(--glow)}
+figure figcaption{font-size:14px;line-height:1.65;color:var(--muted);margin:12px auto 0;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;border-block:1px solid var(--line);padding:54px 0 60px}
+.steps svg{width:32px;height:32px;stroke:var(--blue);stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;fill:none}
+h2{font-size:clamp(25px,2.6vw,38px);line-height:1.32;letter-spacing:-.035em}
+.steps h2{font-size:22px;margin:14px 0 10px}
+.steps p,details p{color:var(--muted);line-height:1.85}
+.guide{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding:80px 0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:19px 0;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--subtle);font-size:22px;font-weight:400}
+details[open] summary:after{content:"−"}
+details p{padding:0 32px 20px 0}details a{color:var(--blue-ink);text-decoration:underline;text-underline-offset:3px}
+code{display:block;overflow-wrap:anywhere;font:13px/1.6 var(--mono);margin-top:6px}
+footer .wrap{padding:30px 0 46px;border-top:1px solid var(--line);justify-content:space-between;gap:20px;flex-wrap:wrap}
+.links,.fb{flex-wrap:wrap;font-size:13px;gap:10px 18px}.fb a{font-weight:650;font-size:18px;color:var(--ink)}
+@media(max-width:860px){
+.hero,.guide,.steps{grid-template-columns:1fr;gap:40px}
+.hero{padding:42px 0 56px;text-align:center}.lead{margin:auto;max-width:23em}
+.byline,.actions{justify-content:center}.actions{margin-top:23px}
+.stage{max-width:630px;width:100%;margin:auto;padding:0 3%}
+.steps{padding:38px 0;gap:27px}.steps article{display:grid;grid-template-columns:32px 1fr;gap:4px 16px}
+.steps h2{margin:0;font-size:20px}.steps p{grid-column:2}.guide{padding:46px 0;gap:16px}
+}
+@media(max-width:500px){
+header{padding:16px 0}.brand{font-size:18px;gap:6px}.brand img{width:31px;height:31px}.plat{gap:12px;font-size:13px}
+.soon{display:none}.hero{padding-top:32px}.lead{max-width:19em}.download{padding:13px 18px}
+h1{font-size:clamp(41px,12vw,56px)}.actions{gap:15px}.switcher{margin-top:24px}.stage{padding-inline:1%}
+figure figcaption{font-size:13px}.meta{font-size:12px}.steps p,details p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.download:hover{transform:none}.download{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="/note/"><img src="/macos/assets/vime-note.png" alt="">Vime Note</a>
+  <nav class="plat" aria-label="Vime 输入法"><a href="/">Vime for Mac</a><a href="/android/">Android</a><span class="soon">iOS<em>即将推出</em></span></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="byline">Vime 速记本 <span>for macOS</span></div>
+      <h1>先说下来，<br><span>再慢慢写。</span></h1>
+      <p class="lead">把随口说的想法记成草稿，随时回听录音。选中几句让 AI 帮你整理，满意了再替换。</p>
+      <div class="actions">
+        <a class="download" href="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/note/beta/VimeNote-1.13.0-2026121603-macos.zip">
+          <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>
+          下载 Vime Note</a>
+        <a href="#install">安装说明 ↓</a>
+      </div>
+      <p class="meta">1.13.0 公测版　·　macOS 14 及以上　·　ZIP 27.8 MB</p>
+    </div>
+    <figure class="stage">
+      <div class="shot">
+        <a href="/macos/assets/note-selection.png" aria-label="放大查看选文实图"><img src="/macos/assets/note-selection.png" alt="浅色编辑窗口中，选中读书会的见面时间，浮条显示整理和按要求改"></a>
+        <a href="/macos/assets/note-suggestion.png" aria-label="放大查看建议实图" class="dark" hidden><img src="/macos/assets/note-suggestion.png" alt="深色编辑窗口中，修改建议出现在原句下方，点替换才写入正文"></a>
+      </div>
+      <div class="switcher" role="group" aria-label="查看应用实图" hidden>
+        <button aria-pressed="true">选中原文</button><button aria-pressed="false">查看建议</button>
+      </div>
+      <figcaption aria-live="polite">选中一句话，直接整理，或写下修改要求。</figcaption>
+    </figure>
+  </section>
+  <section class="steps" aria-label="从录音到文稿">
+    <article><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 14v4m5-9v14m5-19v24m5-19v14m5-16v18m5-12v6"/></svg>
+      <h2>随时接着说</h2><p>新建文稿就能开始听写。临时想起一点细节，回到这篇文稿追加录音，之前写好的内容会保留。</p></article>
+    <article><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 21v-6a12 12 0 0 1 24 0v6M4 16h3a3 3 0 0 1 3 3v6a2 2 0 0 1-2 2H7a3 3 0 0 1-3-3zM28 16h-3a3 3 0 0 0-3 3v6a2 2 0 0 0 2 2h1a3 3 0 0 0 3-3z"/></svg>
+      <h2>回听原话</h2><p>在文稿旁打开「录音与转写」，边听边核对时间、数字和人名。即使中途停止转写，录音也会保留。</p></article>
+    <article><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 5H7a3 3 0 0 0-3 3v17a3 3 0 0 0 3 3h17a3 3 0 0 0 3-3v-9M13 15 25 3l4 4-12 12-6 2zM22 6l4 4"/></svg>
+      <h2>只改选中的几句</h2><p>对照原文修改建议，复制出来，或点「替换」写回选区。改完想回到原文，按 ⌘Z 就能撤销。</p></article>
+  </section>
+  <section class="guide" id="install">
+    <h2>安装与使用</h2>
+    <div>
+      <details open><summary>需要先安装 Vime 吗？</summary><p>不需要。Vime 速记本可以独立使用。下载 ZIP 并解压，把 Vime Note 拖入「应用程序」后打开。支持 Apple 芯片和 Intel 芯片的 Mac。</p></details>
+      <details><summary>怎样从 Vime 快速打开速记本？</summary><p>安装<a href="/">同版本的 Vime</a>，在「设置」的实验室中启用速记，再点菜单栏面板里的「速记」。从旧版升级前，请先保存文稿并结束录音。若看到协议不兼容提示，可在 Vime 的「设置 › 速记」下载配套版本。</p></details>
+      <details><summary>哪些内容会发送到云端？</summary><p>听写可以选择本机识别。使用云端转写时，录音会发送到所选服务。使用选区整理时，所选文字和你填写的修改要求会发送至整理服务，可能产生费用。发送前请核对文稿底栏的服务信息。</p></details>
+      <details><summary>如何核对下载的安装包？</summary><p>Vime Note 1.13.0（2026121603）已通过 Apple 公证。ZIP 文件的 SHA-256 为<code>99d5ef18891a69ebda487903d9b28838b1b0ff07c9ef60ba7a6e7b6ac8696e91</code></p></details>
+    </div>
+  </section>
+</main>
+    <footer class="site-footer"><div class="wrap">
+      <div class="fb"><a href="/">Vime</a><span>由个人开发维护</span></div>
+      <div class="links">
+        <a href="/">Mac 版</a>
+        <a href="/android/">Android 版</a>
+        <a href="/macos/privacy/">隐私政策</a>
+        <a href="/macos/support/">帮助与支持</a>
+        <a href="mailto:kida.wong@gmail.com">联系作者</a>
+        <a id="icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" hidden>京ICP备2026046839号-2</a>
+      </div>
+    </div></footer>
+    <script>
+      if (['vimebot.com', 'www.vimebot.com'].includes(location.hostname.toLowerCase())) document.getElementById('icp').hidden = false;
+    </script>
+<script>
+const switcher = document.querySelector('.switcher');
+const buttons = switcher.querySelectorAll('button');
+const shots = document.querySelectorAll('.shot a');
+const caption = document.querySelector('figcaption');
+const captions = [caption.textContent, '先看建议，点「替换」才会改动选中的原文。'];
+switcher.hidden = false;
+buttons.forEach((button, i) => button.addEventListener('click', () => {
+  buttons.forEach((item, j) => {
+    item.setAttribute('aria-pressed', String(i === j));
+    shots[j].hidden = i !== j;
+  });
+  caption.textContent = captions[i];
+}));
+</script>
+</body>
+</html>

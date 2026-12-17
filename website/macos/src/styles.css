@@ -531,3 +531,7 @@ img{max-width:100%}
 .gsteps button.done .fg{stroke-dashoffset:0}
 @keyframes ringfill{to{stroke-dashoffset:0}}
 .menu textarea{width:100%;min-height:64px;margin-top:6px;padding:8px 10px;border:0;border-radius:10px;background:var(--line-soft);color:var(--ink);font:12px/1.5 var(--mono);resize:none}
+
+.topline{flex-wrap:wrap}
+.note-link{display:inline-flex;align-items:center;gap:3px;margin-left:6px;color:var(--blue-ink);font-size:13px;font-weight:550;letter-spacing:0}
+.note-link:hover{text-decoration:underline;text-underline-offset:3px}
