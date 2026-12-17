@@ -45,6 +45,8 @@ class WebsiteSyncTests(unittest.TestCase):
         # The Android page ships with the keyboard screenshots it references.
         self.assertIn("android/index.html", files)
         self.assertIn("note/index.html", files)
+        self.assertEqual(set(sync.PAGES_ONLY), {"note/index.html", "sitemap.xml"})
+        self.assertIn("https://vimebot.ai/note/", files["note/index.html"].decode())
         self.assertIn("macos/assets/note-suggestion.png", files)
         self.assertIn("android/privacy/index.html", files)
         self.assertIn("android/support/index.html", files)

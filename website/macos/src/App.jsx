@@ -184,7 +184,7 @@ export function App() {
         <div className="glow a"/>
         <VoiceLines level={level} reduced={reduced}/>
         <div className="wrap">
-          <div className="topline"><i/>Vime for macOS<span className="new">{channel.versionName} 已更新</span><a className="note-link" href="/note/">Vime 速记本 <ArrowRight aria-hidden="true"/></a></div>
+          <div className="topline"><i/>Vime for macOS<span className="new">{channel.versionName} 已更新</span><a className="note-link" href="https://vimebot.ai/note/">Vime 速记本 <ArrowRight aria-hidden="true"/></a></div>
           <div className="composition">
             <div className="headline">
               <h1 id="hero-title"><span className="mask"><span>把想法，</span></span><span className="mask"><span>整理成<span className="accent">清晰的表达<span className="ul"/><i aria-hidden="true"/></span></span></span></h1>
