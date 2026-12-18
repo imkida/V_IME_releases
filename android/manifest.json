@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-18T08:39:28Z",
+  "generatedAt": "2026-12-18T17:01:01Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.10.0-dogfood.10",
-      "versionCode": 417,
-      "title": "417 · 修复听写点按完成与长按松手",
-      "summary": "修复点按听写完成时误报「已暂存，点按重试」、长按松手不完成，以及听写提示总是显示「松手完成」的问题。其余与 415 相同，沿用原统计选择。可选更新，仅同签名且版本号低于 417 的用户可覆盖升级。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.10",
-      "apkName": "V_IME-v1.10.0-dogfood.10-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.10/V_IME-v1.10.0-dogfood.10-debug.apk",
-      "apkSha256": "bbd28e053c4c5d61fa5fdf359784b7f508bb8617f165733bf7b124083a3c2f5d",
+      "versionName": "1.10.0-dogfood.11",
+      "versionCode": 418,
+      "title": "418 · 长按换行一键排版，修复打字丢拼音",
+      "summary": "长按「换行」可一键排版；九宫格第二个键按微信规则显示「重输」或「换行」；修复部分应用里打字时偶尔丢掉正在输入的拼音；面板改为只在顶部导航栏横滑切换。沿用原统计选择。可选更新，仅同签名且版本号低于 418 的用户可覆盖升级。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.11",
+      "apkName": "V_IME-v1.10.0-dogfood.11-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.11/V_IME-v1.10.0-dogfood.11-debug.apk",
+      "apkSha256": "108f611081cd8a2290acb70f6163d3abe72cdfffbf27a9cb03464c52a4a2eb9f",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.10/417/V_IME-v1.10.0-dogfood.10-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.11/418/V_IME-v1.10.0-dogfood.11-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
