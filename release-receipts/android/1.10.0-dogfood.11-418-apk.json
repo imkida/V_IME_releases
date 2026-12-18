@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "source": "user-distribution",
+  "published": true,
+  "verifiedAtUTC": "2026-12-18T17:04:05Z",
+  "apk": {
+    "name": "V_IME-v1.10.0-dogfood.11-debug.apk",
+    "packageName": "com.vime.android",
+    "versionCode": 418,
+    "versionName": "1.10.0-dogfood.11",
+    "sha256": "108f611081cd8a2290acb70f6163d3abe72cdfffbf27a9cb03464c52a4a2eb9f",
+    "sizeBytes": 116890374,
+    "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059"
+  },
+  "admissionIdentity": {
+    "platform": "android",
+    "appVersion": "1.10.0-dogfood.11",
+    "buildNumber": "418",
+    "releaseChannel": "public-beta"
+  },
+  "publicDebugSlot": {
+    "oss": "https://vimebot.com/downloads/android/1.10.0-dogfood.11/418/V_IME-v1.10.0-dogfood.11-debug.apk",
+    "ossSha256": "108f611081cd8a2290acb70f6163d3abe72cdfffbf27a9cb03464c52a4a2eb9f",
+    "anonymousFullDownloadVerified": true,
+    "checks": [
+      "size",
+      "sha256",
+      "apksigner",
+      "aapt-package-version"
+    ]
+  }
+}
