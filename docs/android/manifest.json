@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-17T03:58:50Z",
+  "generatedAt": "2026-12-18T08:39:28Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.10.0-dogfood.8",
-      "versionCode": 415,
-      "title": "415 · 默认面板、横滑切换与听写写入保护",
-      "summary": "可设置默认面板，横滑切换语音、键盘和速记。修复听写停录后切换输入框可能写错位置的问题，改进剪贴板预览与速记中断提示。沿用原统计选择。可选更新，仅同签名且版本号低于 415 的用户可覆盖升级。已装 416 请保留当前版本。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.8",
-      "apkName": "V_IME-v1.10.0-dogfood.8-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.8/V_IME-v1.10.0-dogfood.8-debug.apk",
-      "apkSha256": "a1258fb442c127e4d7cce61573a8be2180ba4f98f73b93db807e1c3761acb6a8",
+      "versionName": "1.10.0-dogfood.10",
+      "versionCode": 417,
+      "title": "417 · 修复听写点按完成与长按松手",
+      "summary": "修复点按听写完成时误报「已暂存，点按重试」、长按松手不完成，以及听写提示总是显示「松手完成」的问题。其余与 415 相同，沿用原统计选择。可选更新，仅同签名且版本号低于 417 的用户可覆盖升级。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.10",
+      "apkName": "V_IME-v1.10.0-dogfood.10-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.10/V_IME-v1.10.0-dogfood.10-debug.apk",
+      "apkSha256": "bbd28e053c4c5d61fa5fdf359784b7f508bb8617f165733bf7b124083a3c2f5d",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.8/415/V_IME-v1.10.0-dogfood.8-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.10/417/V_IME-v1.10.0-dogfood.10-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
