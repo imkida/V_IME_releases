@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "kind": "vime-release-artifact-verification-v1",
+  "verifiedAtUTC": "2026-12-20T07:22:45.764Z",
+  "release": {
+    "platform": "macos",
+    "appVersion": "1.14.0",
+    "buildNumber": "2026122001",
+    "releaseChannel": "public-beta",
+    "artifactSHA256": "a622e1203b269bf830c2e79b3e9ca10edcb673f7f1fc51dd9e62c02b2e24d138",
+    "source": "user-distribution"
+  },
+  "artifact": {
+    "fileName": "V_IME-1.14.0-2026122001-macos.dmg",
+    "kind": "dmg",
+    "byteSize": 44805827
+  },
+  "bundle": {
+    "bundleIdentifier": "com.vime.app.macos",
+    "shortVersion": "1.14.0",
+    "buildNumber": "2026122001",
+    "releaseChannel": "public-beta",
+    "teamIdentifier": "PGXQ8WQ6VT"
+  },
+  "checks": [
+    {
+      "name": "artifact-sha256",
+      "status": "passed"
+    },
+    {
+      "name": "dmg-codesign-developer-id",
+      "status": "passed"
+    },
+    {
+      "name": "dmg-stapler-validate",
+      "status": "passed"
+    },
+    {
+      "name": "dmg-attach-readonly",
+      "status": "passed"
+    },
+    {
+      "name": "app-codesign-deep-strict",
+      "status": "passed"
+    },
+    {
+      "name": "app-codesign-developer-id-requirement",
+      "status": "passed"
+    },
+    {
+      "name": "info-plist",
+      "status": "passed"
+    }
+  ],
+  "gatekeeper": "assessments-disabled-not-evidence",
+  "tool": {
+    "name": "release-allowlist-v2-tool.js",
+    "sourceSHA256": "83519a953ca57dad32b027f37e3ea93f9de771f332f5a710be1240689292e9f7"
+  }
+}
