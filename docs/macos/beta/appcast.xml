@@ -4,31 +4,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VIME</title>
         <item>
-            <title>1.13.1</title>
-            <pubDate>Sat, 19 Dec 2026 01:08:44 +0800</pubDate>
+            <title>1.14.0</title>
+            <pubDate>Sun, 20 Dec 2026 15:20:37 +0800</pubDate>
             <link>https://imkida.github.io/V_IME_releases/macos/</link>
-            <sparkle:version>2026121801</sparkle:version>
-            <sparkle:shortVersionString>1.13.1</sparkle:shortVersionString>
+            <sparkle:version>2026122001</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Vime 1.13.1 公测更新
+            <description sparkle:format="markdown"><![CDATA[# Vime 1.14.0 公测更新
 
-构建号 2026121801
+构建号 2026122001
 
 适用 macOS 14 及以上。此次更新为可选公测。
 
+## Vime
+
+- 在「设置 › 速记」点「下载」后，Vime 会自己把 Vime Note 装进「应用程序」并打开，不用再去「下载」文件夹里拖。安装前会核对签名和 Apple 安全检查，旧版放进废纸篓，需要时可以找回。如果自动安装失败，且下载的 Vime Note 通过了校验，可以到「下载」文件夹里手动安装。
+- 电脑上有好几份 Vime Note（比如旧备份、「下载」或废纸篓里的）时，Vime 会打开配套的那一份，不会再打开旧版后一直提示不匹配。
+- 已安装的 Vime Note 太旧、无法和 Vime 配套时，即使它的版本号更高，Vime 也会换成配套版本；如果它比 Vime 还新，会提示先更新 Vime。
+
 ## Vime Note
 
-- 听写、整理和交互页排版可以直接选用 Vime 里已有的服务，包括 Vime 云服务，不必在 Vime Note 里再填一遍 Key。选用 Vime 的服务时，Key 留在 Vime，不会交给 Vime Note。也可以继续使用本机识别、离线听写或在 Vime Note 里自己添加的配置。选用云端服务时，录音或文稿会发送到所选服务，可能产生费用。
-- 设置页重新整理，「我的配置」可以编辑和删除。在设置页改外观和配色，文稿窗口会立即跟随。
-- 选中文字整理并替换后，状态栏会出现撤销按钮，可以原位撤回，撤回后还能重做。整理浮条不再把正文挤开，重新选文确认时按回车也不会误替换。
-- 文稿库、正文和听写侧栏改用更细的滚动条，仍遵循系统的滚动条显示设置。
+- 新增「关于」页，可以查看版本、和 Vime 的连接状态，打开更新说明，一键复制诊断信息。
+- Vime Note 可以自己检查更新：默认每天检查一次，有新版本时只提醒，不会自动下载安装。也可以在菜单或「设置 › 关于」里手动检查更新。
+- 整理结果不再显示「来源核对」提示。
 
-这次需要把 Vime 和 Vime Note 都更新到 1.13.1，只更新其中一个时两者无法连接。更新前请先保存文稿并结束正在进行的录音。如果只更新了 Vime，可以在 Vime 的「设置 › 速记」下载配套的 Vime Note。
+建议两个一起更新。如果先更新了 Vime，打开 Vime 的「设置 › 速记」，点「下载新版」换上配套的 Vime Note 后就能继续连接。如果先更新了 Vime Note，仍可从 Vime 1.13.1 的「设置 › 速记」打开它，之后再更新 Vime。
 ]]></description>
-            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.13.1/2026121801/V_IME-1.13.1-2026121801-macos.zip" length="40161613" type="application/octet-stream" sparkle:edSignature="U3kZaVYJPbZ4s5qP/htjFpp+0ZysmOk33dGP0uO0iqf35daKD4iEB3B5SYresQs95CvDDzEOpFp8DO8PMDU/Cw=="></enclosure>
+            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.14.0/2026122001/V_IME-1.14.0-2026122001-macos.zip" length="40260851" type="application/octet-stream" sparkle:edSignature="kh/HOWuFTpPNEDDFMz0ypFL7Uy1ordzNjdXq/UwZ4fnDmSVXINIqryX4sJZMsz3tGWHtOkMj72mxwYS1zmjaBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JomC1HiwMj0khfJma0fb7VPcUfuc/4QUaTEJGJm8bAajTXEFoYmfzpiQACPBbkz7watRvrmyGQnFhp/dewNWAw==
-length: 2463
+edSignature: BNeAihn36AM6tFm1E4Raxy4scXSrky28cn4K2UKDCieiK6b9lNKZ4gu+3+9yGANGJpc5U//rd2pVZtNGhkACDA==
+length: 2750
 -->
