@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-18T17:01:01Z",
+  "generatedAt": "2026-12-21T04:56:56Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.10.0-dogfood.11",
-      "versionCode": 418,
-      "title": "418 · 长按换行一键排版，修复打字丢拼音",
-      "summary": "长按「换行」可一键排版；九宫格第二个键按微信规则显示「重输」或「换行」；修复部分应用里打字时偶尔丢掉正在输入的拼音；面板改为只在顶部导航栏横滑切换。沿用原统计选择。可选更新，仅同签名且版本号低于 418 的用户可覆盖升级。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.11",
-      "apkName": "V_IME-v1.10.0-dogfood.11-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.11/V_IME-v1.10.0-dogfood.11-debug.apk",
-      "apkSha256": "108f611081cd8a2290acb70f6163d3abe72cdfffbf27a9cb03464c52a4a2eb9f",
+      "versionName": "1.10.0-dogfood.18",
+      "versionCode": 425,
+      "title": "425 · 快速听写松手后即可继续打字",
+      "summary": "长按空格开始听写，松手后可直接打字。轻点暂存提示可到语音页重试。空格横滑不再移动光标，九宫格上滑输入 0 保留。长按换行，滑入气泡松手排版。沿用已有统计选择。仅供同签名且版本号低于 425 的 Debug 版用户选择更新。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.10.0-dogfood.18",
+      "apkName": "V_IME-v1.10.0-dogfood.18-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.18/V_IME-v1.10.0-dogfood.18-debug.apk",
+      "apkSha256": "43bde3bd2be702e6aadf0aedfd74b16a59618416d266b669f59b101af278d304",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.11/418/V_IME-v1.10.0-dogfood.11-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.10.0-dogfood.18/425/V_IME-v1.10.0-dogfood.18-debug.apk"
     },
     "release": {
       "versionName": "1.9.42",
