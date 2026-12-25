@@ -599,7 +599,7 @@ footer .links a:hover{color:var(--ink)}
 @media (max-width:560px){.more-list{grid-template-columns:1fr}}
 
 /* download channels */
-.chans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:36px}
+.chans{display:grid;gap:14px;margin-top:36px}
 .ch{display:grid;gap:10px;align-content:start;padding:26px;border-radius:22px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
 .ch.main{background:linear-gradient(140deg,var(--stage-start),var(--stage-end))}
 .ch .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -617,7 +617,6 @@ footer .links a:hover{color:var(--ink)}
 .req{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:13px;color:var(--muted)}
 .req span{display:inline-flex;align-items:center;gap:7px}
 .req svg{width:15px;height:15px;color:var(--blue-ink)}
-@media (max-width:760px){.chans{grid-template-columns:1fr}}
 
 .tomac{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:22px 26px;border-radius:22px;background:var(--section-accent);transition:transform var(--t-base) var(--ease)}
 .tomac:hover{transform:translateY(-2px)}
@@ -709,7 +708,7 @@ footer .links a:hover{color:var(--ink)}
       <p class="lead">装在键盘里的语音输入法。在任何应用里按住说话，需要时也能直接打拼音。</p>
       <div class="acts" id="intro">
         <a class="dl" data-android="release:apk" href="https://vimebot.com/downloads/android/1.9.42/374/V_IME-v1.9.42-release.apk"><svg><use href="#i-dl"/></svg>下载 Android 版</a>
-        <p class="meta"><span data-android="release:version">v1.9.42</span> · Android 8.0 及以上 · <a href="#download">也可试用公测版</a></p>
+        <p class="meta"><span data-android="release:version">v1.9.42</span> · Android 8.0 及以上</p>
       </div>
     </div>
   </div>
@@ -795,21 +794,10 @@ footer .links a:hover{color:var(--ink)}
             <a class="copy" data-android="release:mirror" href="https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.42/V_IME-v1.9.42-release.apk">备用下载（GitHub）</a>
           </div>
         </div>
-        <div class="ch">
-          <div class="top"><b>公测版</b><span class="tag mute">尝鲜</span></div>
-          <span class="v" data-android="debug:version">v1.10.0</span>
-          <p class="note">抢先体验新功能，可能不够稳定</p>
-          <div class="act">
-            <a class="alt" data-android="debug:apk" href="https://vimebot.com/downloads/android/1.10.0-dogfood.18/425/V_IME-v1.10.0-dogfood.18-debug.apk"><svg><use href="#i-dl"/></svg>下载公测版</a>
-            <button class="copy" type="button" data-android="debug:sha" data-copy="43bde3bd2be702e6aadf0aedfd74b16a59618416d266b669f59b101af278d304">复制 SHA-256</button>
-            <a class="copy" data-android="debug:mirror" href="https://github.com/imkida/V_IME_releases/releases/download/android-v1.10.0-dogfood.18/V_IME-v1.10.0-dogfood.18-debug.apk">备用下载（GitHub）</a>
-          </div>
-        </div>
       </div>
       <div class="req" data-reveal>
         <span><svg><use href="#i-check"/></svg>Android 8.0 及以上</span>
-        <span><svg><use href="#i-key"/></svg>可领取默认云端服务，也可用自己的服务</span>
-        <span><svg><use href="#i-lock"/></svg>正式版和公测版签名不同，不能混装</span>
+        <span><svg><use href="#i-key"/></svg>云端识别和整理需填写自己的服务密钥</span>
       </div>
     </div>
   </section>

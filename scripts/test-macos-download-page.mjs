@@ -299,7 +299,7 @@ test('shared site tokens drift fails the read-only check and is repaired by sync
 test('Android page carries the canonical Android download data', () => {
   const manifest = JSON.parse(readFileSync(path.join(ROOT, 'android', 'manifest.json'), 'utf8'));
   const html = readFileSync(path.join(ROOT, 'docs', 'android', 'index.html'), 'utf8');
-  for (const name of ['release', 'debug']) {
+  for (const name of ['release']) {
     const channel = manifest.channels[name];
     assert.ok(html.includes(`data-android="${name}:apk" href="${channel.apkOssUrl}"`), `${name} OSS primary`);
     assert.ok(html.includes(`data-android="${name}:mirror" href="${channel.apkUrl}"`), `${name} GitHub backup`);
@@ -312,15 +312,15 @@ test('Android page carries the canonical Android download data', () => {
     assert.equal(refreshAndroidPage(html, changedTitle), html);
   }
   assert.ok(html.includes('稳定版本，推荐日常使用'));
-  assert.ok(html.includes('抢先体验新功能，可能不够稳定'));
+  assert.doesNotMatch(html, /公测版|data-android="debug:/);
   assert.doesNotMatch(html, /正在 TestFlight|data-android="\w+:title"/);
-  assert.match(html, /release:version">[^<]+<\/span> · Android 8.0 及以上 · <a href="#download">也可试用公测版<\/a>/);
+  assert.match(html, /release:version">[^<]+<\/span> · Android 8.0 及以上<\/p>/);
   assert.throws(() => refreshAndroidPage(html.replace('release:version', 'release:title'), manifest), /marker the sync does not understand/);
   assert.equal(refreshAndroidPage(html, manifest), html);
-  assert.throws(() => refreshAndroidPage(html.replace('data-android="debug:apk"', 'data-android="beta:apk"'), manifest),
+  assert.throws(() => refreshAndroidPage(html.replace('data-android="release:apk"', 'data-android="beta:apk"'), manifest),
     /no channels\.beta/);
   const stale = structuredClone(manifest);
-  stale.channels.debug.versionCode += 1;
+  stale.channels.release.versionCode += 1;
   assert.throws(() => refreshAndroidPage(html, stale), /must match this version and channel/);
 });
 
@@ -336,23 +336,22 @@ test('an Android release refreshes the Android page without a second command', (
     for (const name of ['update-manifest.mjs', 'sync-download-page.mjs']) {
       writeFileSync(path.join(sandbox, 'scripts', name), readFileSync(path.join(ROOT, 'scripts', name)));
     }
-    const apkUrl = 'https://github.com/imkida/V_IME_releases/releases/download/android-v9.9.9-dogfood.1/V_IME-v9.9.9-dogfood.1-debug.apk';
-    const apkOssUrl = 'https://vimebot.com/downloads/android/9.9.9-dogfood.1/999/V_IME-v9.9.9-dogfood.1-debug.apk';
+    const apkUrl = 'https://github.com/imkida/V_IME_releases/releases/download/android-v9.9.9/V_IME-v9.9.9-release.apk';
+    const apkOssUrl = 'https://vimebot.com/downloads/android/9.9.9/999/V_IME-v9.9.9-release.apk';
     const result = spawnSync(process.execPath, [realpathSync(path.join(sandbox, 'scripts', 'update-manifest.mjs')),
-      '--platform', 'android', '--channel', 'debug', '--version-name', '9.9.9-dogfood.1', '--version-code', '999',
-      '--title', 'v9.9.9-dogfood.1 — 合成网页同步', '--summary', 'Synthetic release metadata test', '--tag', 'android-v9.9.9-dogfood.1',
-      '--asset-name', 'V_IME-v9.9.9-dogfood.1-debug.apk', '--asset-url', apkUrl, '--sha256', 'a'.repeat(64),
+      '--platform', 'android', '--channel', 'release', '--version-name', '9.9.9', '--version-code', '999',
+      '--title', 'v9.9.9 — 合成网页同步', '--summary', 'Synthetic release metadata test', '--tag', 'android-v9.9.9',
+      '--asset-name', 'V_IME-v9.9.9-release.apk', '--asset-url', apkUrl, '--sha256', 'a'.repeat(64),
       '--apk-oss-url', apkOssUrl,
       '--certificate-sha256', 'b'.repeat(64)],
     { encoding: 'utf8', cwd: sandbox });
     assert.equal(result.status, 0, result.stderr);
     assert.match(result.stdout, /Synced website pages/);
     const html = readFileSync(path.join(sandbox, 'docs', 'android', 'index.html'), 'utf8');
-    assert.ok(html.includes(`data-android="debug:apk" href="${apkOssUrl}"`));
-    assert.ok(html.includes(`data-android="debug:mirror" href="${apkUrl}"`));
-    assert.ok(html.includes('data-android="debug:version">v9.9.9<'));
+    assert.ok(html.includes(`data-android="release:apk" href="${apkOssUrl}"`));
+    assert.ok(html.includes(`data-android="release:mirror" href="${apkUrl}"`));
+    assert.ok(html.includes('data-android="release:version">v9.9.9<'));
     assert.ok(!html.includes('合成网页同步'));
-    assert.ok(html.includes('抢先体验新功能，可能不够稳定'));
     assert.equal(readFileSync(path.join(sandbox, 'docs/android/manifest.json'), 'utf8'),
       readFileSync(path.join(sandbox, 'android/manifest.json'), 'utf8'));
     assert.equal(syncDownloadPage({ repoRoot: sandbox, check: true }).changed, false);
