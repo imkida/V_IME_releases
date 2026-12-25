@@ -12,7 +12,7 @@ const paths = ['/', '/macos/', '/android/', '/note/', '/privacy/', '/support/', 
 const legalArticleHashes = {
   'docs/privacy/index.html': 'de6063232bbca0e486fd3f712516bab9d5a0a6a751f12e8e6b5c65df766263a5',
   'docs/support/index.html': '05fa2ff594a97322eaaf1b6399deedb5da350238660ee1a845e5042e365ce875',
-  'docs/macos/privacy/index.html': '53dc13ab10b3c469ac6bc49c3cee4bedaeb957a61ec58416a27b344cbba3489a',
+  'docs/macos/privacy/index.html': '09139a5296d0d08719a78314953ee354dfea931506b4086928191465de6e1bbf',
   'docs/macos/support/index.html': '22e04137b84b909b5cfd591e0c2d12299be28490e3d0ab0f9e283e9723302372'
 };
 
