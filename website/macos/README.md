@@ -20,7 +20,7 @@
 
 ## Vime 速记本
 
-独立下载页位于 `docs/note/index.html`。配对更新时，先核对已公开的 Note ZIP，再一起更新页面中的版本、链接、大小和 SHA-256。两张合成文稿实图放在 `docs/macos/assets/`。
+独立下载页位于 `docs/note/index.html`。配对更新时，先核对已公开的 Note DMG，再一起更新页面中的版本、链接、大小和 SHA-256。两张合成文稿实图放在 `docs/macos/assets/`。
 
 ## 分享图
 
