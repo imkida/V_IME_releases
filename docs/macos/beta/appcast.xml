@@ -4,36 +4,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VIME</title>
         <item>
-            <title>1.14.0</title>
-            <pubDate>Sun, 20 Dec 2026 15:20:37 +0800</pubDate>
+            <title>1.15.0</title>
+            <pubDate>Mon, 28 Dec 2026 23:46:45 +0800</pubDate>
             <link>https://imkida.github.io/V_IME_releases/macos/</link>
-            <sparkle:version>2026122001</sparkle:version>
-            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <sparkle:version>2026122804</sparkle:version>
+            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Vime 1.14.0 公测更新
+            <description sparkle:format="markdown"><![CDATA[# Vime 和 Vime Note 1.15.0 公测更新
 
-构建号 2026122001
-
-适用 macOS 14 及以上。此次更新为可选公测。
+构建号 2026122804，适用于 macOS 14 及以上。可选择更新，建议两个应用一起升级。
 
 ## Vime
 
-- 在「设置 › 速记」点「下载」后，Vime 会自己把 Vime Note 装进「应用程序」并打开，不用再去「下载」文件夹里拖。安装前会核对签名和 Apple 安全检查，旧版放进废纸篓，需要时可以找回。如果自动安装失败，且下载的 Vime Note 通过了校验，可以到「下载」文件夹里手动安装。
-- 电脑上有好几份 Vime Note（比如旧备份、「下载」或废纸篓里的）时，Vime 会打开配套的那一份，不会再打开旧版后一直提示不匹配。
-- 已安装的 Vime Note 太旧、无法和 Vime 配套时，即使它的版本号更高，Vime 也会换成配套版本；如果它比 Vime 还新，会提示先更新 Vime。
+- 普通听写会按聊天和文档等场景整理。使用有权限的 Vime 云服务或跟随官方模板的北京百炼时，这些场景改用千问 4。手动指定的型号和服务地址保持不变。
+- 支持接收经过签名的整理规则和配套型号。没有可用的新配置时仍可使用随包规则。
+- 停顿后继续说话，实时预览会接着显示前文。听写历史改为两栏，装有 Vime Note 时可到 Note 查看速记。
 
 ## Vime Note
 
-- 新增「关于」页，可以查看版本、和 Vime 的连接状态，打开更新说明，一键复制诊断信息。
-- Vime Note 可以自己检查更新：默认每天检查一次，有新版本时只提醒，不会自动下载安装。也可以在菜单或「设置 › 关于」里手动检查更新。
-- 整理结果不再显示「来源核对」提示。
+- 在文末续记时保留已有笔记名称，新增内容可以先预览再追加。
+- 整理草稿和选文操作的布局更紧凑，修复了鼠标在听写按钮上移动时变回文本光标的问题。
 
-建议两个一起更新。如果先更新了 Vime，打开 Vime 的「设置 › 速记」，点「下载新版」换上配套的 Vime Note 后就能继续连接。如果先更新了 Vime Note，仍可从 Vime 1.13.1 的「设置 › 速记」打开它，之后再更新 Vime。
+## 使用前请留意
+
+- 搜索框、单行表单和「保留语气」仍可能使用 qwen-plus。若你的百炼账号无权使用该型号，这些场景可能失败，连接检测也可能显示不可用。手动指定 qwen-plus 的配置不会自动切换。
+- 两种云服务的可用范围取决于账号权限。官方云的新型号尚未在本次公测中完成真实请求验证。纯英文和 Markdown 输入的整理效果仍在评估。
 ]]></description>
-            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.14.0/2026122001/V_IME-1.14.0-2026122001-macos.zip" length="40260851" type="application/octet-stream" sparkle:edSignature="kh/HOWuFTpPNEDDFMz0ypFL7Uy1ordzNjdXq/UwZ4fnDmSVXINIqryX4sJZMsz3tGWHtOkMj72mxwYS1zmjaBg=="></enclosure>
+            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.15.0/2026122804/V_IME-1.15.0-2026122804-macos.zip" length="41163447" type="application/octet-stream" sparkle:edSignature="8uzh0IqFW6nhBs+nhoGyH3Mi+eAsVRqtsE5Y99tE2XrVZBf/zKVxa4PyCGj/QdAtJzE7ZGXz6EX43d4eXmJrBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BNeAihn36AM6tFm1E4Raxy4scXSrky28cn4K2UKDCieiK6b9lNKZ4gu+3+9yGANGJpc5U//rd2pVZtNGhkACDA==
-length: 2750
+edSignature: vM1OH+3Z+JMdpu1esW3zKDrAx/eOtQ2SZ36fxNn2bnKcaTmUWe3ZqMcN5ej3fvUKEFbqszKQsqmKopRhrY4MCg==
+length: 2540
 -->
