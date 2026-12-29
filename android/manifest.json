@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-28T15:42:05Z",
+  "generatedAt": "2026-12-29T05:56:49Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
@@ -18,18 +18,18 @@
       "apkOssUrl": "https://vimebot.com/downloads/android/1.12.0-dogfood.1/448/V_IME-v1.12.0-dogfood.1-debug.apk"
     },
     "release": {
-      "versionName": "1.9.42",
-      "versionCode": 374,
-      "title": "1.9.42 · OpenAI 实时听写与服务设置更新",
-      "summary": "可在实验室开启 OpenAI 实时听写并在输入框预览草稿。支持分别检查听写和整理服务，可为速记、历史记录与个人词库分别加锁。稳定版 343 可直接覆盖升级。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.9.42",
-      "apkName": "V_IME-v1.9.42-release.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.9.42/V_IME-v1.9.42-release.apk",
-      "apkSha256": "85a97457949d2d6696d4246f41aa16b3889f237434fa9b178a1d6dcea4aaf309",
+      "versionName": "1.12.0",
+      "versionCode": 449,
+      "title": "1.12.0 · 听写整理、编辑和服务配置更新",
+      "summary": "北京百炼预置的听写整理、搜索和表单采用千问 4，整框编辑默认关闭。保留个人自填的服务地址和型号。默认云服务资格以应用内提示为准。374 稳定版用户可直接覆盖升级，请保留应用数据。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.12.0",
+      "apkName": "V_IME-v1.12.0-release.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.12.0/V_IME-v1.12.0-release.apk",
+      "apkSha256": "3831ec488a662efbedcb11f6f78c1aba01c8b9d4fe9c64e866ff27090836bd35",
       "certificateSha256": "1a5177214cd36ccd57126b532442b6e2f74461c9686f9b78b56e79c686afcbe6",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.9.42/374/V_IME-v1.9.42-release.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.12.0/449/V_IME-v1.12.0-release.apk"
     }
   },
   "platform": "android"
