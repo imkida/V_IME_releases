@@ -1,41 +1,41 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-20T07:25:48Z",
+  "generatedAt": "2026-12-28T15:51:06Z",
   "platform": "macos",
   "channels": {
     "beta": {
-      "versionName": "1.14.0",
-      "title": "VIME macOS v1.14.0 beta · build 2026122001 · macOS 14+ · 已通过 macOS 安全检查",
-      "summary": "# Vime 1.14.0 公测更新\n\n构建号 2026122001\n\n适用 macOS 14 及以上。此次更新为可选公测。\n\n## Vime\n\n- 在「设置 › 速记」点「下载」后，Vime 会自己把 Vime Note 装进「应用程序」并打开，不用再去「下载」文件夹里拖。安装前会核对签名和 Apple 安全检查，旧版放进废纸篓，需要时可以找回。如果自动安装失败，且下载的 Vime Note 通过了校验，可以到「下载」文件夹里手动安装。\n- 电脑上有好几份 Vime Note（比如旧备份、「下载」或废纸篓里的）时，Vime 会打开配套的那一份，不会再打开旧版后一直提示不匹配。\n- 已安装的 Vime Note 太旧、无法和 Vime 配套时，即使它的版本号更高，Vime 也会换成配套版本；如果它比 Vime 还新，会提示先更新 Vime。\n\n## Vime Note\n\n- 新增「关于」页，可以查看版本、和 Vime 的连接状态，打开更新说明，一键复制诊断信息。\n- Vime Note 可以自己检查更新：默认每天检查一次，有新版本时只提醒，不会自动下载安装。也可以在菜单或「设置 › 关于」里手动检查更新。\n- 整理结果不再显示「来源核对」提示。\n\n建议两个一起更新。如果先更新了 Vime，打开 Vime 的「设置 › 速记」，点「下载新版」换上配套的 Vime Note 后就能继续连接。如果先更新了 Vime Note，仍可从 Vime 1.13.1 的「设置 › 速记」打开它，之后再更新 Vime。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/macos-v1.14.0",
+      "versionName": "1.15.0",
+      "title": "VIME macOS v1.15.0 beta · build 2026122804 · macOS 14+ · 已通过 macOS 安全检查",
+      "summary": "# Vime 和 Vime Note 1.15.0 公测更新\n\n构建号 2026122804，适用于 macOS 14 及以上。可选择更新，建议两个应用一起升级。\n\n## Vime\n\n- 普通听写会按聊天和文档等场景整理。使用有权限的 Vime 云服务或跟随官方模板的北京百炼时，这些场景改用千问 4。手动指定的型号和服务地址保持不变。\n- 支持接收经过签名的整理规则和配套型号。没有可用的新配置时仍可使用随包规则。\n- 停顿后继续说话，实时预览会接着显示前文。听写历史改为两栏，装有 Vime Note 时可到 Note 查看速记。\n\n## Vime Note\n\n- 在文末续记时保留已有笔记名称，新增内容可以先预览再追加。\n- 整理草稿和选文操作的布局更紧凑，修复了鼠标在听写按钮上移动时变回文本光标的问题。\n\n## 使用前请留意\n\n- 搜索框、单行表单和「保留语气」仍可能使用 qwen-plus。若你的百炼账号无权使用该型号，这些场景可能失败，连接检测也可能显示不可用。手动指定 qwen-plus 的配置不会自动切换。\n- 两种云服务的可用范围取决于账号权限。官方云的新型号尚未在本次公测中完成真实请求验证。纯英文和 Markdown 输入的整理效果仍在评估。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/macos-v1.15.0",
       "mandatory": false,
-      "buildNumber": 2026122001,
+      "buildNumber": 2026122804,
       "minSystemVersion": "14.0",
       "assets": [
         {
-          "name": "V_IME-1.14.0-2026122001-macos.dmg",
-          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.14.0/2026122001/V_IME-1.14.0-2026122001-macos.dmg",
-          "sha256": "a622e1203b269bf830c2e79b3e9ca10edcb673f7f1fc51dd9e62c02b2e24d138",
-          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.14.0/V_IME-1.14.0-2026122001-macos.dmg",
-          "sizeBytes": 44805827,
+          "name": "V_IME-1.15.0-2026122804-macos.dmg",
+          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.15.0/2026122804/V_IME-1.15.0-2026122804-macos.dmg",
+          "sha256": "39019d0cd507899cb3b1da2b0fb7b661dc7386acc017d28c5188c5dde982bbff",
+          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.15.0/V_IME-1.15.0-2026122804-macos.dmg",
+          "sizeBytes": 45822787,
           "installerType": "dmg",
           "arch": "universal",
           "minSystemVersion": "14.0"
         },
         {
-          "name": "V_IME-1.14.0-2026122001-macos.zip",
-          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.14.0/2026122001/V_IME-1.14.0-2026122001-macos.zip",
-          "sha256": "40a7e2ecd7e6200efbfae8a31971b5aed3d077a37df20ef156cda1cd9264cacc",
-          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.14.0/V_IME-1.14.0-2026122001-macos.zip",
-          "sizeBytes": 40260851,
+          "name": "V_IME-1.15.0-2026122804-macos.zip",
+          "url": "https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.15.0/2026122804/V_IME-1.15.0-2026122804-macos.zip",
+          "sha256": "c45fe2e81d49cfb1d65e9f4c215cd63b6e0db4453f976824f5cdbe8651808923",
+          "mirrorUrl": "https://github.com/imkida/V_IME_releases/releases/download/macos-v1.15.0/V_IME-1.15.0-2026122804-macos.zip",
+          "sizeBytes": 41163447,
           "installerType": "zip",
           "arch": "universal",
           "minSystemVersion": "14.0",
-          "sparkleEdDsaSignature": "kh/HOWuFTpPNEDDFMz0ypFL7Uy1ordzNjdXq/UwZ4fnDmSVXINIqryX4sJZMsz3tGWHtOkMj72mxwYS1zmjaBg=="
+          "sparkleEdDsaSignature": "8uzh0IqFW6nhBs+nhoGyH3Mi+eAsVRqtsE5Y99tE2XrVZBf/zKVxa4PyCGj/QdAtJzE7ZGXz6EX43d4eXmJrBg=="
         }
       ],
       "appcastUrl": "https://imkida.github.io/V_IME_releases/macos/beta/appcast.xml",
-      "sparkleEdDsaSignature": "kh/HOWuFTpPNEDDFMz0ypFL7Uy1ordzNjdXq/UwZ4fnDmSVXINIqryX4sJZMsz3tGWHtOkMj72mxwYS1zmjaBg=="
+      "sparkleEdDsaSignature": "8uzh0IqFW6nhBs+nhoGyH3Mi+eAsVRqtsE5Y99tE2XrVZBf/zKVxa4PyCGj/QdAtJzE7ZGXz6EX43d4eXmJrBg=="
     }
   },
   "productName": "VIME",

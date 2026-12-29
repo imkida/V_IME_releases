@@ -47,7 +47,7 @@ function DownloadButton({ dmg, compact = false, className = '' }) {
 }
 
 function DownloadOptions({ release, refreshFailed, onNotice }) {
-  const { channel, dmg, zip } = release;
+  const { channel, dmg } = release;
   const [fallback, setFallback] = useState('');
   async function copy(value) {
     try { await navigator.clipboard.writeText(value); onNotice('已复制到剪贴板'); }
@@ -57,7 +57,6 @@ function DownloadOptions({ release, refreshFailed, onNotice }) {
     <summary>其他下载与校验 <CaretDown/></summary>
     <div className="menu">
       <p>其他下载</p>
-      {zip && <a href={zip.url}>ZIP 文件 <span className="k">{megabytes(zip.sizeBytes)} MB <ArrowUpRight size={12}/></span></a>}
       {dmg.mirrorUrl && <a href={dmg.mirrorUrl}>备用下载 <span className="k"><ArrowUpRight size={12}/></span></a>}
       <p>文件校验</p>
       <button type="button" onClick={() => copy(dmg.sha256)}>复制 SHA-256 <span className="k"><Copy size={13}/></span></button>
