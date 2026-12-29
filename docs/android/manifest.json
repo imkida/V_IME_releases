@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-29T05:56:49Z",
+  "generatedAt": "2026-12-29T15:11:02Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.12.0-dogfood.1",
-      "versionCode": 448,
-      "title": "448 · 智能整理和选区编辑更新",
-      "summary": "本次 Android 公测尚未开放默认云端服务。如看到“待领取”，请先在设置 → 服务配置 → + 添加中配置个人服务。搜索与部分单行场景仍依赖原型号。更新聊天、文档和通用整理，修复选区编辑误删备注的问题。445 私测版的部分实验功能未包含在内。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.12.0-dogfood.1",
-      "apkName": "V_IME-v1.12.0-dogfood.1-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.12.0-dogfood.1/V_IME-v1.12.0-dogfood.1-debug.apk",
-      "apkSha256": "b2621e645c9c1bee362821741bae24ca944f9edd621fb8467ec9f599cd41e7d3",
+      "versionName": "1.12.1-dogfood.1",
+      "versionCode": 450,
+      "title": "450 · 搜索框、单行表单与翻译整理更新",
+      "summary": "Android 官方云尚未开放。如看到「待领取」，可在设置 → 服务配置 → + 添加中配置个人服务。北京百炼预置改用千问 4 整理搜索框和单行表单的输入，旧短译设置按常规翻译执行。保留自填地址和型号。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.12.1-dogfood.1",
+      "apkName": "V_IME-v1.12.1-dogfood.1-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.12.1-dogfood.1/V_IME-v1.12.1-dogfood.1-debug.apk",
+      "apkSha256": "073e7724bfce0d6f3a641242db73f291453d9e8639c9a61763dc2a1e9c76f3c2",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.12.0-dogfood.1/448/V_IME-v1.12.0-dogfood.1-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.12.1-dogfood.1/450/V_IME-v1.12.1-dogfood.1-debug.apk"
     },
     "release": {
       "versionName": "1.12.0",
