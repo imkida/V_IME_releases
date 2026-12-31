@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-29T15:11:02Z",
+  "generatedAt": "2026-12-31T04:35:16Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
@@ -18,18 +18,18 @@
       "apkOssUrl": "https://vimebot.com/downloads/android/1.12.1-dogfood.1/450/V_IME-v1.12.1-dogfood.1-debug.apk"
     },
     "release": {
-      "versionName": "1.12.0",
-      "versionCode": 449,
-      "title": "1.12.0 · 听写整理、编辑和服务配置更新",
-      "summary": "北京百炼预置的听写整理、搜索和表单采用千问 4，整框编辑默认关闭。保留个人自填的服务地址和型号。默认云服务资格以应用内提示为准。374 稳定版用户可直接覆盖升级，请保留应用数据。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.12.0",
-      "apkName": "V_IME-v1.12.0-release.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.12.0/V_IME-v1.12.0-release.apk",
-      "apkSha256": "3831ec488a662efbedcb11f6f78c1aba01c8b9d4fe9c64e866ff27090836bd35",
+      "versionName": "1.12.1",
+      "versionCode": 455,
+      "title": "1.12.1 · 修复 API Key 可能发到错误地址",
+      "summary": "修复更换服务地址或导入配置后，API Key 可能发到错误地址的问题。已保存 Key 的自定义地址，需先删除 Key 才能更换或删除。导入配置时如更换了 Key，需重新确认自定义地址。449 正式版可直接覆盖升级，保留设置、词库和历史。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.12.1",
+      "apkName": "V_IME-v1.12.1-release.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.12.1/V_IME-v1.12.1-release.apk",
+      "apkSha256": "6ace55aafa67527b610cf0f0e897e7750cd3b707dfa6f14cea9688f5ec59ceee",
       "certificateSha256": "1a5177214cd36ccd57126b532442b6e2f74461c9686f9b78b56e79c686afcbe6",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.12.0/449/V_IME-v1.12.0-release.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.12.1/455/V_IME-v1.12.1-release.apk"
     }
   },
   "platform": "android"
