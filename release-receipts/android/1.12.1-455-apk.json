@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "source": "user-distribution",
+  "published": true,
+  "verifiedAtUTC": "2026-12-31T04:36:26Z",
+  "apk": {
+    "name": "V_IME-v1.12.1-release.apk",
+    "packageName": "com.vime.android",
+    "versionName": "1.12.1",
+    "versionCode": 455,
+    "sha256": "6ace55aafa67527b610cf0f0e897e7750cd3b707dfa6f14cea9688f5ec59ceee",
+    "sizeBytes": 114642677,
+    "certificateSha256": "1a5177214cd36ccd57126b532442b6e2f74461c9686f9b78b56e79c686afcbe6"
+  },
+  "admissionIdentity": {
+    "platform": "android",
+    "appVersion": "1.12.1",
+    "buildNumber": "455",
+    "releaseChannel": "stable"
+  },
+  "publicReleaseSlot": {
+    "oss": "https://vimebot.com/downloads/android/1.12.1/455/V_IME-v1.12.1-release.apk",
+    "ossSha256": "6ace55aafa67527b610cf0f0e897e7750cd3b707dfa6f14cea9688f5ec59ceee",
+    "anonymousFullDownloadVerified": true,
+    "checks": [
+      "size",
+      "sha256",
+      "apksigner",
+      "aapt-package-version"
+    ]
+  }
+}
