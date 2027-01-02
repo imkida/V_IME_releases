@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "kind": "vime-release-artifact-verification-v1",
+  "verifiedAtUTC": "2027-01-02T05:43:03.350Z",
+  "release": {
+    "platform": "macos",
+    "appVersion": "1.16.0",
+    "buildNumber": "2027010201",
+    "releaseChannel": "public-beta",
+    "artifactSHA256": "4b8cf5badde9e73d0a3632c2a45904beda39a438ad5560b71164e18a9812b020",
+    "source": "user-distribution"
+  },
+  "artifact": {
+    "fileName": "V_IME-1.16.0-2027010201-macos.zip",
+    "kind": "zip",
+    "byteSize": 40933926
+  },
+  "bundle": {
+    "bundleIdentifier": "com.vime.app.macos",
+    "shortVersion": "1.16.0",
+    "buildNumber": "2027010201",
+    "releaseChannel": "public-beta",
+    "teamIdentifier": "PGXQ8WQ6VT"
+  },
+  "checks": [
+    {
+      "name": "artifact-sha256",
+      "status": "passed"
+    },
+    {
+      "name": "zip-extract",
+      "status": "passed"
+    },
+    {
+      "name": "app-codesign-deep-strict",
+      "status": "passed"
+    },
+    {
+      "name": "app-codesign-developer-id-requirement",
+      "status": "passed"
+    },
+    {
+      "name": "app-stapler-validate",
+      "status": "passed"
+    },
+    {
+      "name": "info-plist",
+      "status": "passed"
+    }
+  ],
+  "gatekeeper": "assessments-disabled-not-evidence",
+  "tool": {
+    "name": "release-allowlist-v2-tool.js",
+    "sourceSHA256": "83519a953ca57dad32b027f37e3ea93f9de771f332f5a710be1240689292e9f7"
+  }
+}

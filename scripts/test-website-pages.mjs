@@ -7,13 +7,13 @@ const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8'
 const paths = ['/', '/macos/', '/android/', '/note/', '/privacy/', '/support/', '/macos/privacy/', '/macos/support/', '/android/privacy/', '/android/support/'];
 
 // SHA-256 of each complete <article>…</article> block, including whitespace. iOS pages are the
-// origin/main 80a0166a originals; the Mac pages were updated on 2026-11-11 for anonymous usage statistics.
+// origin/main 80a0166a originals; the Mac pages were last updated on 2027-01-02 for 1.16.0.
 // Any further policy text change must update these on purpose. No Git needed at test time.
 const legalArticleHashes = {
   'docs/privacy/index.html': 'de6063232bbca0e486fd3f712516bab9d5a0a6a751f12e8e6b5c65df766263a5',
   'docs/support/index.html': '05fa2ff594a97322eaaf1b6399deedb5da350238660ee1a845e5042e365ce875',
-  'docs/macos/privacy/index.html': 'eb3526e26e6fdfeac19bc75a51569e401713e62c29fd0f6021a305bb11d914a2',
-  'docs/macos/support/index.html': '22e04137b84b909b5cfd591e0c2d12299be28490e3d0ab0f9e283e9723302372'
+  'docs/macos/privacy/index.html': '5a759875e86149a66e138778416843e2ab7c4dbaa1cf8d6859a923ccec41494f',
+  'docs/macos/support/index.html': '8d04ae58fe9d6b9b93bec32ec70a81ff5cf530327d1c75ca33dedf5145d3471f'
 };
 
 test('legal article bytes remain identical to the original pages', () => {
