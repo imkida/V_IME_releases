@@ -4,36 +4,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VIME</title>
         <item>
-            <title>1.15.0</title>
-            <pubDate>Mon, 28 Dec 2026 23:46:45 +0800</pubDate>
+            <title>1.16.0</title>
+            <pubDate>Sat, 02 Jan 2027 14:38:52 +0800</pubDate>
             <link>https://imkida.github.io/V_IME_releases/macos/</link>
-            <sparkle:version>2026122804</sparkle:version>
-            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
+            <sparkle:version>2027010201</sparkle:version>
+            <sparkle:shortVersionString>1.16.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Vime 和 Vime Note 1.15.0 公测更新
+            <description sparkle:format="markdown"><![CDATA[# Vime 和 Vime Note 1.16.0 公测更新
 
-构建号 2026122804，适用于 macOS 14 及以上。可选择更新，建议两个应用一起升级。
+构建号 2027010201，适用于 macOS 14 及以上。可选择更新，建议两个应用一起升级。
 
-## Vime
-
-- 普通听写会按聊天和文档等场景整理。使用有权限的 Vime 云服务或跟随官方模板的北京百炼时，这些场景改用千问 4。手动指定的型号和服务地址保持不变。
-- 支持接收经过签名的整理规则和配套型号。没有可用的新配置时仍可使用随包规则。
-- 停顿后继续说话，实时预览会接着显示前文。听写历史改为两栏，装有 Vime Note 时可到 Note 查看速记。
-
-## Vime Note
-
-- 在文末续记时保留已有笔记名称，新增内容可以先预览再追加。
-- 整理草稿和选文操作的布局更紧凑，修复了鼠标在听写按钮上移动时变回文本光标的问题。
-
-## 使用前请留意
-
-- 搜索框、单行表单和「保留语气」仍可能使用 qwen-plus。若你的百炼账号无权使用该型号，这些场景可能失败，连接检测也可能显示不可用。手动指定 qwen-plus 的配置不会自动切换。
-- 两种云服务的可用范围取决于账号权限。官方云的新型号尚未在本次公测中完成真实请求验证。纯英文和 Markdown 输入的整理效果仍在评估。
+- 「逐字稿」和「保留语气」合并为「轻度整理」，去掉语气词和口头重复，保留原来的说法。
+- 「自动记住改过的词」默认开启。在原输入框改正听写中的错词，Vime 会记在本机，可在「设置 › 词库」关闭。
+- 智能整理结果被截断时，改用识别原文。写入失败时，可在听写胶囊上复制结果，敏感输入框除外。
+- 离线听写（需 macOS 15.5 及以上）更换识别模型，疑似认错语言时会按中文再识别一次。正在使用离线听写的，会在空闲且网络和电量允许时自动更新模型。
+- 修复松开按键后仍可能开始录音、麦克风断开后听写不结束的问题。
+- 设置、首次引导、听写胶囊和输入统计重新设计。Vime Note 的录音侧栏可以按录音和转写版本查看分段。
 ]]></description>
-            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.15.0/2026122804/V_IME-1.15.0-2026122804-macos.zip" length="41163447" type="application/octet-stream" sparkle:edSignature="8uzh0IqFW6nhBs+nhoGyH3Mi+eAsVRqtsE5Y99tE2XrVZBf/zKVxa4PyCGj/QdAtJzE7ZGXz6EX43d4eXmJrBg=="></enclosure>
+            <enclosure url="https://vime-public-releases-cn-shanghai.oss-cn-shanghai.aliyuncs.com/macos/1.16.0/2027010201/V_IME-1.16.0-2027010201-macos.zip" length="40933926" type="application/octet-stream" sparkle:edSignature="7TQ0/Z1KIO1SvXWEiZjzUZYKH8xGJhiSOvu8EBGi8aBWCnjwMVfPCPk3NMSETDsK8gX6zT7E51dojbyS3WPZAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vM1OH+3Z+JMdpu1esW3zKDrAx/eOtQ2SZ36fxNn2bnKcaTmUWe3ZqMcN5ej3fvUKEFbqszKQsqmKopRhrY4MCg==
-length: 2540
+edSignature: BvyFlxDynUfb0qUhFDq5XlJ7hgD7m6Py0bGN2FgwzkXI04gPfMkQxO1Lmqw5nb0GClJNYronKbFZbnsmARTHDQ==
+length: 2246
 -->
