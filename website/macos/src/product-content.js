@@ -37,14 +37,9 @@ export const outputStyles = [
     focus: '主要看登录流程，这次先不看支付。'
   },
   {
-    name: '保留语气', short: '轻微修正', busy: '正在修正',
-    output: '明天下午三点咱们过一下方案吧。文档我会提前发，主要看一下登录流程，支付这块这次先不看。',
-    focus: '咱们过一下方案吧。'
-  },
-  {
-    name: '逐字稿', short: '保留原文', busy: '正在处理',
-    output: originalText,
-    focus: ''
+    name: '轻度整理', short: '保留原说法', busy: '正在整理',
+    output: '明天下午三点咱们过一下方案吧，文档我会提前发，主要看一下登录流程，支付这块这次先不看。',
+    focus: '咱们过一下方案吧，'
   }
 ];
 

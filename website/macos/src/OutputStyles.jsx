@@ -78,7 +78,7 @@ export function OutputStyles({ reduced }) {
   const choose = next => { userAt.current = Date.now(); show(next, true); };
   const active = outputStyles[style];
   const done = elapsed === Infinity;
-  const doneText = plan.deleted || plan.inserted ? `已整理 · 删 ${plan.deleted} 字 · 补 ${plan.inserted} 字` : '原话保留，一字未改';
+  const doneText = `已整理 · 删 ${plan.deleted} 字 · 补 ${plan.inserted} 字`;
   const parts = active.focus ? active.output.split(active.focus) : [active.output];
   const classes = item => {
     if (item.op === '+') {
