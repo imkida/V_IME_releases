@@ -17,8 +17,8 @@ import { isAndroidDevice, isMobileDevice } from './device.js';
 const initialRelease = readRelease(releaseSnapshot);
 const faqs = [
   ['提示辅助功能未授权？', '按图开启 Vime 的辅助功能权限，再回到 Vime。如果仍提示未授权，完全退出后重新打开。'],
-  ['文字没有写进输入框？', '先点一下要输入的位置，再试一次。无法写入时，Vime 会保留结果并提示复制。已开启本地历史时，也可以在「历史」找回保存的结果。'],
-  ['默认服务不可用？', '先检查网络和应用内的服务状态，也可以在设置中填写自己的服务密钥。'],
+  ['文字没有写进输入框？', '先点一下要输入的位置，再试一次。无法确认写入时，请先核对输入框，点「已核对」后再按听写胶囊提示复制。敏感输入时不可复制。已开启本地历史时，也可以在「历史」找回保存的结果。'],
+  ['默认服务不可用？', '先检查网络和剩余时长。可在「设置 › 模型服务」选择个人配置。'],
   ['右 Command 和外接键盘冲突？', '部分外接键盘、远程桌面或改键工具可能拦截右 Command。可以在设置中配置备用快捷键。'],
   ['怎么反馈问题？', '可以发邮件到 kida.wong@gmail.com，请附上 macOS 和 Vime 版本、使用的 App、操作步骤及问题截图。不要发送密码、验证码或完整聊天记录。']
 ];
@@ -222,11 +222,11 @@ export function App() {
               <div className="card" id="privacy" data-reveal>
                 <h3><ShieldCheck className="i"/>隐私与服务</h3>
                 <p className="plead">默认使用云端服务，也可以换成你自己的。</p>
-                <div className="chips"><span><Clock/>本地历史默认关闭</span><span><Microphone/>历史不含录音</span><span><Lock/>密码框不自动写入</span></div>
+                <div className="chips"><span><Clock/>本地历史默认关闭</span><span><Microphone/>录音可暂存本机</span><span><Lock/>密码框不自动写入</span></div>
                 <div className="fine">
-                  <p>录音发送到当前启用的识别服务；整理、翻译或编辑时，所需文字发送到文本处理服务。</p>
-                  <p>保存个人服务密钥后，优先使用你的服务；密钥存放在 macOS 钥匙串。</p>
-                  <p>使用 Apple Speech 备用识别时，音频可能由 Apple 处理。</p>
+                  <p>云端识别会发送录音，离线听写和轻度整理在本机完成。智能整理、翻译和编辑会将所需文字发给所选服务。开启本地历史后，未识别成功的录音可能保存在本机的速记中。</p>
+                  <p>听写和智能整理可分别选择服务。个人服务密钥保存在 macOS 钥匙串。</p>
+                  <p>官方云不可用时，默认改用系统识别，录音可能交给 Apple 处理，可在「设置 › 模型服务」关闭。</p>
                   <p>有疑问可发邮件至 <a href="mailto:kida.wong@gmail.com">kida.wong@gmail.com</a>。</p>
                 </div>
                 <p className="card-foot"><a href="/macos/privacy/">阅读隐私政策<ArrowRight/></a></p>

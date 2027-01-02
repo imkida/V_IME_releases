@@ -6,7 +6,7 @@ import { useTimeline, useVisible } from './hooks';
 const steps = [
   { title: '安装并启动', caption: '打开 DMG，拖入 Applications，再从应用程序中启动。', duration: 5000 },
   { title: '允许录音和输入', caption: '分别打开麦克风和辅助功能中的 Vime 开关，再回到 Vime。', duration: 5400 },
-  { title: '确认服务配置', caption: '默认服务可直接试用；有自己的 API Key 再填写。', duration: 5600 },
+  { title: '确认服务配置', caption: '可领取官方云服务试用时长，也可选择个人配置。', duration: 5600 },
   { title: '用右 ⌘ 输入', caption: '点进输入框，按住右 Command 说话，松开后写入。', duration: 6400 }
 ];
 const Icon = () => <img className="appicon" src={appIconUrl} alt=""/>;
@@ -51,11 +51,11 @@ function Scenes({ step, typing }) {
     <div className={'sv s3' + (step === 2 ? ' on' : '')}>
       <div className="mbar"><b/><span>访达</span><span>文件</span><span>编辑</span><span className="r"><span>Wi‑Fi</span><MenuMark/><span>周二 10:24</span></span></div>
       <div className="pop"><div className="hd"><i/>Vime 已就绪</div><span className="it">历史</span><span className="it set">设置</span><span className="it">退出</span></div>
-      <div className="mwin swin"><Bar title="Vime 设置 · 服务配置"/>
+      <div className="mwin swin"><Bar title="Vime 设置 · 模型服务"/>
         <div className="in">
-          <div className="ready"><span className="ck"><Check weight="bold"/></span><div><b>默认云端服务</b><small>可直接试用</small></div></div>
+          <div className="ready"><span className="ck"><Check weight="bold"/></span><div><b>官方云服务</b><small>领取试用时长</small></div></div>
           <div className="kfield"><div className="lb"><span>个人服务密钥</span><span>可选</span></div><div className="v"><code>••••••••••••</code><span className="save">保存</span></div></div>
-          <div className="knote">→ 保存后优先使用个人服务</div>
+          <div className="knote">→ 保存后，按用途选择服务</div>
         </div>
       </div>
       <span className="click a"/><span className="click b"/><span className="click c"/><Pointer/>
