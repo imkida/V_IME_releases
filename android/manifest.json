@@ -1,21 +1,21 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-31T12:21:15Z",
+  "generatedAt": "2027-01-02T02:26:08Z",
   "packageName": "com.vime.android",
   "channels": {
     "debug": {
-      "versionName": "1.13.0-dogfood.4",
-      "versionCode": 454,
-      "title": "454 · 设置更好找，打字和听写更稳",
-      "summary": "设置重新分组，候选更稳，新增宽屏双栏。",
-      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.13.0-dogfood.4",
-      "apkName": "V_IME-v1.13.0-dogfood.4-debug.apk",
-      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.13.0-dogfood.4/V_IME-v1.13.0-dogfood.4-debug.apk",
-      "apkSha256": "7607dd824be1452e9b9f8414975a7fb4e8ed139aff3e772cb3fa4d3de6831aac",
+      "versionName": "1.13.0-dogfood.14",
+      "versionCode": 465,
+      "title": "465 · 听写可选离线，改过的词会自动记住",
+      "summary": "可直接选择离线听写，网络不佳时可改用离线模型。「逐字稿」改名为「轻度整理」。",
+      "releaseUrl": "https://github.com/imkida/V_IME_releases/releases/tag/android-v1.13.0-dogfood.14",
+      "apkName": "V_IME-v1.13.0-dogfood.14-debug.apk",
+      "apkUrl": "https://github.com/imkida/V_IME_releases/releases/download/android-v1.13.0-dogfood.14/V_IME-v1.13.0-dogfood.14-debug.apk",
+      "apkSha256": "fcf42f1b90c99687b7f2aec0c74b4a3ce736bd31183855f171078614ad7ebf0b",
       "certificateSha256": "4513e5bc726058d40be6020e1bbfc2d0c0fbf4e81d3b04a393cba394cd195059",
       "mandatory": false,
       "minSupportedVersionCode": 1,
-      "apkOssUrl": "https://vimebot.com/downloads/android/1.13.0-dogfood.4/454/V_IME-v1.13.0-dogfood.4-debug.apk"
+      "apkOssUrl": "https://vimebot.com/downloads/android/1.13.0-dogfood.14/465/V_IME-v1.13.0-dogfood.14-debug.apk"
     },
     "release": {
       "versionName": "1.12.1",
